@@ -1,0 +1,12 @@
+{
+  "name": "limonchello-maternity-pwa",
+  "version": "1.0.0",
+  "description": "PWA de seguimiento gestacional día a día con diagramas SVG y estilo de guías de maternidad",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

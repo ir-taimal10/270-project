@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Dulce Espera · Guía Día a Día</title>
+
+    <!-- PWA Meta -->
+    <link rel="manifest" href="./manifest.webmanifest">
+    <meta name="theme-color" content="#EC708E">
+    <meta name="description" content="Seguimiento gestacional día a día con diagramas SVG y guía de maternidad">
+
+    <!-- iOS Safari PWA Meta -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Dulce Espera">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
+
+    <!-- Typography & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header matching reference app structure -->
+        <header class="app-header">
+            <div class="greeting">
+                <div class="brand-row">
+                    <h1>Dulce Espera</h1>
+                    <button id="themeToggle" class="icon-chip" onclick="toggleTheme()" aria-label="Cambiar tema">
+                        <span class="material-icons-round" id="themeIcon">light_mode</span>
+                    </button>
+                </div>
+                <p id="header-subtitle">Guía de Gestación Día a Día</p>
+                <div class="header-actions">
+                    <button id="offlineBtn" class="offline-btn" onclick="forceOfflineCache()">☁️ Guardar Offline</button>
+                    <button id="todayQuickBtn" class="today-pill" onclick="jumpToToday()">📍 Hoy: Sem 13+3</button>
+                </div>
+            </div>
+            <div class="profile-pic" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="28" height="28" fill="none">
+                    <circle cx="24" cy="24" r="19" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 3"/>
+                    <path d="M24 12c6.5 0 11.5 5 11.5 11.5 0 7.6-5.7 13.5-11.5 16.5-5.8-3-11.5-8.9-11.5-16.5C12.5 17 17.5 12 24 12z" fill="#FFFFFF" fill-opacity="0.92"/>
+                    <circle cx="24" cy="22" r="4.5" fill="#EC708E"/>
+                </svg>
+            </div>
+        </header>
+
+        <main class="content">
+            <!-- Summary Glass Card with Prominent Gestation Progress Bar (completes at 9 months / 280 days) -->
+            <section class="summary-card glass" id="summary-card">
+                <div class="card-header">
+                    <div>
+                        <span class="eyebrow" id="day-counter-label">DÍA 94 DE 280</span>
+                        <h2 id="hero-gestation-title">Semana 13 · 3 días</h2>
+                    </div>
+                    <span class="status-badge pulse" id="trimester-badge">2° Trimestre</span>
+                </div>
+
+                <!-- Highlighted Progress Spotlight -->
+                <div class="progress-spotlight">
+                    <div class="progress-hero-top">
+                        <div class="progress-title-group">
+                            <span id="progress-label">Progreso hacia los 9 meses</span>
+                            <strong class="progress-days-badge" id="progress-days-badge">94 de 280 días · Faltan 186</strong>
+                        </div>
+                        <div class="progress-percent-hero" id="progress-percent">33.6%</div>
+                    </div>
+
+                    <div class="progress-track-wrap">
+                        <div class="progress-container">
+                            <div class="progress-bar" id="main-progress">
+                                <span class="progress-shimmer"></span>
+                            </div>
+                        </div>
+                        <div class="progress-thumb" id="progress-thumb" aria-hidden="true"></div>
+                    </div>
+
+                    <!-- 9-Month Interactive Milestone Bar -->
+                    <div class="months-track" id="months-track" aria-label="Progreso por meses (1 a 9)"></div>
+                </div>
+
+                <!-- Trimester Milestone Strip -->
+                <div class="trimester-scale" id="trimester-scale">
+                    <div class="tri-seg t1" data-tri="1"><span>1° Tri (Sem 1–12)</span></div>
+                    <div class="tri-seg t2" data-tri="2"><span>2° Tri (Sem 13–27)</span></div>
+                    <div class="tri-seg t3" data-tri="3"><span>3° Tri (Sem 28–40)</span></div>
+                </div>
+
+                <div class="card-stats">
+                    <div class="stat">
+                        <span class="material-icons-round">straighten</span>
+                        <div>
+                            <small>Tamaño aprox.</small>
+                            <strong id="hero-size">~7.6 cm · Limón</strong>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <span class="material-icons-round">monitor_weight</span>
+                        <div>
+                            <small>Peso &amp; Mes</small>
+                            <strong id="hero-weight">~26 g · Mes 4</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary-footer">
+                    <p class="travel-dates" id="pregnancy-dates">Faltan 186 días · 9 meses: 40 semanas</p>
+                    <button class="date-config-btn" onclick="toggleDateAdjust()" title="Ajustar fecha base">
+                        <span class="material-icons-round">tune</span>
+                    </button>
+                </div>
+
+                <div id="date-adjust-drawer" class="date-adjust-drawer">
+                    <label for="lmp-input">Fecha de última menstruación (FUM):</label>
+                    <div class="date-adjust-row">
+                        <input type="date" id="lmp-input">
+                        <button class="mini-btn" onclick="applyCustomLmp()">Aplicar</button>
+                        <button class="mini-btn ghost" onclick="resetDefaultLmp()">Sem 13+3</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Navigation Tabs -->
+            <nav class="tabs" role="tablist">
+                <button class="tab active" data-tab="itinerario" onclick="switchTab('itinerario', this)">Día a Día</button>
+                <button class="tab" data-tab="guia" onclick="switchTab('guia', this)">Guía &amp; Controles</button>
+                <button class="tab" data-tab="checklist" onclick="switchTab('checklist', this)">Mi Checklist</button>
+            </nav>
+
+            <!-- TAB 1: Día a Día -->
+            <section id="itinerario-tab" class="tab-content active-tab">
+                <!-- Day Stepper + Week Selector -->
+                <div class="day-navigator glass">
+                    <button class="nav-arrow" onclick="stepDay(-1)" aria-label="Día anterior">
+                        <span class="material-icons-round">chevron_left</span>
+                    </button>
+                    <div class="nav-center">
+                        <span class="nav-date" id="selected-calendar-date">3 Dic 2026</span>
+                        <strong id="selected-day-pill">Semana 13 · Día 3</strong>
+                    </div>
+                    <button class="nav-arrow" onclick="stepDay(1)" aria-label="Día siguiente">
+                        <span class="material-icons-round">chevron_right</span>
+                    </button>
+                </div>
+
+                <!-- Quick Week Scroller (1..40) -->
+                <div class="week-strip-wrap">
+                    <div class="week-strip" id="week-strip"></div>
+                </div>
+
+                <!-- Active Day Ficha Card with SVG Diagrams -->
+                <article class="ficha-card glass" id="active-ficha"></article>
+
+                <!-- Day-by-Day Timeline for Current/Selected Week (expandable like italia-app) -->
+                <div class="timeline-header-row">
+                    <h3 id="timeline-section-title">Etapas de la Semana 13</h3>
+                    <button class="filter-toggle-btn" id="all-weeks-btn" onclick="toggleTimelineScope()">Ver todas las etapas</button>
+                </div>
+                <div class="section-alert">
+                    <strong>💡 Tip:</strong> Toca cualquier día para expandir su resumen o abrir su ficha con diagramas SVG.
+                </div>
+                <div class="timeline" id="timeline-container"></div>
+            </section>
+
+            <!-- TAB 2: Guía de Maternidad & Controles -->
+            <section id="guia-tab" class="tab-content">
+                <div class="section-alert">
+                    <strong>🩺 Guía Clínica:</strong> Diagrama maestro de los 9 meses, controles prenatales y señales de cuidado.
+                </div>
+
+                <h3>Mapa Visual de los 9 Meses</h3>
+                <div class="glass diagram-panel" id="master-pregnancy-map"></div>
+
+                <h3 style="margin-top: 26px;">Controles y Ecografías Clave</h3>
+                <div class="list-container" id="controls-container"></div>
+
+                <h3 style="margin-top: 26px;">Nutrición &amp; Bienestar Materno</h3>
+                <p class="section-desc">Recomendaciones esenciales adaptadas al trimestre</p>
+                <div class="list-container" id="nutrition-container"></div>
+
+                <div class="tip-card glass warning-tip">
+                    <span class="material-icons-round">health_and_safety</span>
+                    <p><strong>Señales de alerta:</strong> Consulta de inmediato a tu obstetra ante sangrado vaginal, dolor abdominal intenso, fiebre &gt;38°C, visión borrosa o disminución marcada de movimientos fetales en el 2°/3° trimestre.</p>
+                </div>
+            </section>
+
+            <!-- TAB 3: Mi Checklist -->
+            <section id="checklist-tab" class="tab-content">
+                <div class="packing-header">
+                    <h3>Checklists de Maternidad</h3>
+                    <p>Progreso guardado automáticamente en tu dispositivo</p>
+                </div>
+
+                <div class="packing-section glass">
+                    <h4>🩺 Exámenes &amp; Controles</h4>
+                    <ul class="packing-list" id="check-exams"></ul>
+                </div>
+
+                <div class="packing-section glass" style="margin-top: 18px;">
+                    <h4>🌿 Hábitos Diarios Recomendados</h4>
+                    <ul class="packing-list" id="check-daily"></ul>
+                </div>
+
+                <div class="packing-section glass" style="margin-top: 18px;">
+                    <h4>🎒 Maleta para la Clínica</h4>
+                    <ul class="packing-list" id="check-hospital"></ul>
+                </div>
+
+                <div class="tip-card glass" style="margin-top: 18px;">
+                    <span class="material-icons-round">spa</span>
+                    <p><strong>Recordatorio:</strong> Cada embarazo tiene su propio ritmo. Usa esta guía como acompañamiento diario junto con las indicaciones de tu gineco-obstetra.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal guía HTTPS local (sin servicios externos) -->
+    <div id="offline-https-modal" class="offline-modal" aria-hidden="true">
+        <div class="offline-modal-card glass">
+            <div class="offline-modal-head">
+                <h3>🔒 Activar Offline 100% Local</h3>
+                <button class="icon-chip" onclick="closeHttpsModal()" aria-label="Cerrar">
+                    <span class="material-icons-round">close</span>
+                </button>
+            </div>
+            <p class="offline-modal-desc">
+                iPhone exige <strong>HTTPS</strong> para guardar archivos offline en el navegador. Ya levantamos un servidor HTTPS local en tu propia red Wi-Fi (sin servicios externos):
+            </p>
+            <ol class="offline-steps">
+                <li>Instala el certificado local de confianza en tu iPhone:<br>
+                    <a id="download-ca-link" class="mini-btn inline-link" href="#">1. Descargar Certificado (.crt)</a>
+                </li>
+                <li>En iPhone ve a <strong>Ajustes → Perfil descargado → Instalar</strong>.</li>
+                <li>Luego ve a <strong>Ajustes → General → Información → Certificados de confianza</strong> y activa <em>Dulce Espera Local CA</em>.</li>
+                <li>Abre la versión segura local:<br>
+                    <a id="open-https-link" class="mini-btn inline-link accent-link" href="#">2. Abrir en HTTPS Local (:8443)</a>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+    <script src="./data/days-t1.js"></script>
+    <script src="./data/days-t2.js"></script>
+    <script src="./data/days-t3.js"></script>
+    <script src="./data/gestation.js"></script>
+    <script src="./svg-diagrams.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
