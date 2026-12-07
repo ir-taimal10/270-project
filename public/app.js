@@ -29,11 +29,8 @@ function addDays(dateObj, days) {
 }
 
 function getDefaultLmpIso() {
-    // Ancla el día actual del dispositivo a Semana 13 + 3 días (Día 94 de 280)
-    // y persiste la fecha base para avanzar automáticamente al Día 95 mañana.
-    const now = new Date();
-    const todayLocal = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12, 0, 0);
-    return toLocalISODate(addDays(todayLocal, -DEFAULT_TODAY_GESTATION_DAY));
+    // FUM por defecto para nuevas instalaciones: 1 de septiembre de 2026.
+    return '2026-09-01';
 }
 
 function getActiveLmpDate() {
@@ -493,7 +490,7 @@ async function forceOfflineCache() {
         if ('serviceWorker' in navigator) {
             await navigator.serviceWorker.register('./sw.js');
         }
-        const cache = await caches.open('dulce-espera-v5');
+        const cache = await caches.open('dulce-espera-v6');
         const localResources = [
             './',
             './index.html',
