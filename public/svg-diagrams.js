@@ -11,104 +11,23 @@ function getTrimesterPalette(trimester) {
 }
 
 function renderFetalDiagramSVG(day) {
+    const month = Math.max(1, Math.min(9, day.month));
     const pal = getTrimesterPalette(day.trimester);
-    let innerBody = '';
-    let labels = '';
+    const inner = MONTH_FETUS_INNER[month];
 
-    if (day.stage === 'implantation') {
-        innerBody = `
-            <path d="M40 132 Q110 112 180 132 L180 156 L40 156 Z" fill="${pal.main}" fill-opacity="0.25" stroke="${pal.main}" stroke-width="1.5"/>
-            <circle cx="110" cy="112" r="24" fill="${pal.soft}" stroke="${pal.glow}" stroke-width="2"/>
-            <circle cx="110" cy="112" r="14" fill="${pal.glow}" fill-opacity="0.45"/>
-            <circle cx="105" cy="108" r="4" fill="#FFF8F6"/>
-            <circle cx="115" cy="114" r="3.5" fill="#FFF8F6"/>
-            <circle cx="108" cy="118" r="3" fill="#FFF8F6"/>
-        `;
-        labels = `
-            <line x1="133" y1="106" x2="165" y2="88" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="2 2"/>
-            <text x="167" y="86" fill="var(--svg-ink)" font-size="8.5" font-weight="600">Blastocisto</text>
-            <line x1="65" y1="142" x2="42" y2="152" stroke="var(--svg-muted)" stroke-width="1"/>
-            <text x="16" y="150" fill="var(--svg-muted)" font-size="8">Endometrio</text>
-        `;
-    } else if (day.stage === 'embryo') {
-        innerBody = `
-            <ellipse cx="110" cy="94" rx="56" ry="52" fill="${pal.soft}" stroke="${pal.main}" stroke-width="1.6" stroke-dasharray="4 3"/>
-            <circle cx="78" cy="116" r="10" fill="#FFB27D" fill-opacity="0.45" stroke="#FFB27D" stroke-width="1.2"/>
-            <path d="M124 72 C104 62, 86 76, 90 98 C94 118, 112 126, 128 118" fill="none" stroke="${pal.glow}" stroke-width="14" stroke-linecap="round"/>
-            <circle cx="123" cy="73" r="11" fill="${pal.glow}"/>
-            <circle cx="127" cy="72" r="2" fill="#2A1D24"/>
-            <circle cx="106" cy="94" r="5" fill="#EC708E">
-                <animate attributeName="r" values="4.2;5.8;4.2" dur="1.1s" repeatCount="indefinite"/>
-            </circle>
-        `;
-        labels = `
-            <text x="14" y="24" fill="var(--svg-ink)" font-size="8.5" font-weight="600">Tubo neural</text>
-            <line x1="60" y1="22" x2="96" y2="74" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="2 2"/>
-            <text x="150" y="102" fill="var(--svg-ink)" font-size="8.5" font-weight="600">Latido</text>
-            <line x1="112" y1="94" x2="147" y2="99" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="2 2"/>
-            <text x="14" y="142" fill="var(--svg-muted)" font-size="8">Saco vitelino</text>
-        `;
-    } else if (day.stage === 'early-fetus' || day.stage === 'fetus-t2' || day.stage === 'sensory-fetus') {
-        const dayMicroShift = (day.dayOfWeek - 3) * 0.015;
-        const scale = (day.stage === 'early-fetus' ? 0.78 : day.stage === 'fetus-t2' ? 0.96 : 1.08) + dayMicroShift;
-        const earWave = day.stage === 'sensory-fetus'
-            ? `<path d="M62 56 Q52 68 62 80" fill="none" stroke="#FFB27D" stroke-width="1.5" stroke-linecap="round"/>
-               <path d="M54 50 Q41 68 54 86" fill="none" stroke="#FFB27D" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>`
-            : '';
-        innerBody = `
-            <path d="M110 20 C162 20, 182 58, 174 106 C167 140, 138 156, 110 156 C82 156, 53 140, 46 106 C38 58, 58 20, 110 20 Z"
-                  fill="${pal.soft}" stroke="${pal.main}" stroke-width="2"/>
-            <path d="M158 46 C174 62, 176 96, 160 116 C152 104, 152 60, 158 46 Z"
-                  fill="${pal.main}" fill-opacity="0.58" stroke="${pal.main}" stroke-width="1.5"/>
-            <path d="M157 84 C140 90, 132 108, 112 104" fill="none" stroke="#FFB27D" stroke-width="3" stroke-linecap="round"/>
-            <g transform="translate(106, 90) scale(${scale.toFixed(3)}) translate(-106, -90)">
-                <circle cx="98" cy="64" r="18" fill="${pal.glow}" fill-opacity="0.92"/>
-                <circle cx="91" cy="62" r="2" fill="#32212B"/>
-                <path d="M82 69 Q85 72 88 70" stroke="#32212B" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-                <path d="M102 80 C116 84, 120 106, 108 118 C98 126, 86 118, 88 102 C89 90, 95 82, 102 80 Z"
-                      fill="${pal.glow}" fill-opacity="0.88"/>
-                <path d="M97 88 Q84 86 85 74" fill="none" stroke="${pal.glow}" stroke-width="6.5" stroke-linecap="round"/>
-                <path d="M104 115 Q90 124 93 135" fill="none" stroke="${pal.glow}" stroke-width="7.5" stroke-linecap="round"/>
-            </g>
-            ${earWave}
-        `;
-        labels = `
-            <text x="148" y="34" fill="var(--svg-ink)" font-size="8.2" font-weight="600">Placenta</text>
-            <line x1="164" y1="37" x2="164" y2="54" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="2 2"/>
-            <text x="12" y="138" fill="var(--svg-ink)" font-size="8.2" font-weight="600">Líquido amniótico</text>
-            <line x1="56" y1="129" x2="66" y2="112" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="2 2"/>
-            <text x="145" y="142" fill="var(--svg-muted)" font-size="8">Cordón</text>
-            <line x1="143" y1="138" x2="132" y2="103" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="2 2"/>
-        `;
-    } else {
-        innerBody = `
-            <path d="M110 18 C164 18, 184 56, 174 108 C166 142, 138 156, 110 156 C82 156, 54 142, 46 108 C36 56, 56 18, 110 18 Z"
-                  fill="${pal.soft}" stroke="${pal.main}" stroke-width="2"/>
-            <path d="M72 146 Q110 162 148 146" fill="none" stroke="var(--svg-muted)" stroke-width="2.5" stroke-dasharray="4 3"/>
-            <path d="M158 40 C174 56, 174 88, 160 104 C150 90, 150 56, 158 40 Z"
-                  fill="${pal.main}" fill-opacity="0.58"/>
-            <path d="M156 74 C138 78, 130 92, 116 90" fill="none" stroke="#FFB27D" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="104" cy="118" r="19" fill="${pal.glow}" fill-opacity="0.94"/>
-            <circle cx="96" cy="120" r="2" fill="#2A1D24"/>
-            <path d="M104 100 C92 84, 96 60, 112 52 C128 45, 138 62, 128 84 C122 96, 112 102, 104 100 Z"
-                  fill="${pal.glow}" fill-opacity="0.9"/>
-            <path d="M116 54 Q134 46 126 36" fill="none" stroke="${pal.glow}" stroke-width="8.5" stroke-linecap="round"/>
-            <path d="M98 92 Q84 96 90 108" fill="none" stroke="${pal.glow}" stroke-width="6.5" stroke-linecap="round"/>
-        `;
-        labels = `
-            <text x="12" y="34" fill="var(--svg-ink)" font-size="8.2" font-weight="600">Posición cefálica</text>
-            <line x1="68" y1="38" x2="96" y2="108" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="2 2"/>
-            <text x="148" y="32" fill="var(--svg-ink)" font-size="8.2" font-weight="600">Placenta</text>
-            <text x="142" y="154" fill="var(--svg-muted)" font-size="8">Pelvis</text>
-        `;
-    }
+    const tilt = (day.dayOfWeek - 3) * 1.6;
+    const scale = 0.992 + day.dayOfWeek * 0.002;
+    const wobble = Math.sin(day.dayIndex * 0.8) * 2;
 
     return `
-        <svg viewBox="0 0 220 168" role="img" aria-label="Diagrama fetal ${day.weekLabel}">
-            <rect x="2" y="2" width="216" height="164" rx="14" fill="none"/>
-            <text x="12" y="17" fill="var(--svg-muted)" font-size="7.8" font-weight="700">DÍA ${day.dayIndex}</text>
-            ${innerBody}
-            ${labels}
+        <svg viewBox="0 0 200 230" role="img" aria-label="Desarrollo fetal ${day.shortLabel} · mes ${month}">
+            <g transform="translate(100 112) rotate(${tilt.toFixed(2)}) scale(${scale.toFixed(3)}) translate(-100 -100)">
+                <g transform="translate(0 ${wobble.toFixed(2)})">
+                    ${inner}
+                </g>
+            </g>
+            <text x="12" y="16" fill="var(--svg-muted)" font-size="10" font-weight="700">DÍA ${day.dayIndex} · MES ${month}</text>
+            <text x="100" y="220" text-anchor="middle" fill="${pal.main}" font-size="11" font-weight="700">${day.shortLabel} · ${day.dayOfWeek} de 7</text>
         </svg>
     `;
 }

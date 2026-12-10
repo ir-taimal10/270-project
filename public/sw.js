@@ -1,9 +1,10 @@
-const CACHE_NAME = 'dulce-espera-v6';
+const CACHE_NAME = 'dulce-espera-v7';
 const URLS_TO_CACHE = [
   './',
   './index.html',
   './style.css',
   './app.js',
+  './month-fetus-svgs.js',
   './svg-diagrams.js',
   './data/days-t1.js',
   './data/days-t2.js',

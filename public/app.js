@@ -490,12 +490,13 @@ async function forceOfflineCache() {
         if ('serviceWorker' in navigator) {
             await navigator.serviceWorker.register('./sw.js');
         }
-        const cache = await caches.open('dulce-espera-v6');
+        const cache = await caches.open('dulce-espera-v7');
         const localResources = [
             './',
             './index.html',
             './style.css',
             './app.js',
+            './month-fetus-svgs.js',
             './svg-diagrams.js',
             './data/days-t1.js',
             './data/days-t2.js',
