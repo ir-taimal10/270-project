@@ -1,6 +1,6 @@
 # SVGs de referencia · Feto por mes
 
-Diagramas vectoriales de referencia (un feto por mes). Base para generar las ilustraciones de las fichas diarias.
+Diagramas vectoriales de referencia (un feto por mes) sincronizados con `public/month-fetus-svgs.js`, `public/month-3-fetus.svg` y `public/month-9-fetus.svg`.
 
 ## Índice
 
@@ -21,16 +21,27 @@ Diagramas vectoriales de referencia (un feto por mes). Base para generar las ilu
 _Feto 1 mes_
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 1 mes">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M92 92 C88 78 102 72 110 80 C118 88 112 102 102 104 C94 106 94 100 92 92 Z" fill="#FFB2A0"/>
-  <circle cx="104" cy="84" r="2.2" fill="#3A2A2A"/>
-  <path d="M98 106 C106 112 118 112 124 106" stroke="#FFB2A0" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">1 MONTH</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 205" width="200" height="205" role="img" aria-label="Feto 1 mes">
+    
+  <!-- Pared muscular uterina coral -->
+  <path d="M98 14 C138 12 170 40 176 76 C181 102 184 128 173 152 C160 180 132 194 98 192 C60 190 32 162 24 124 C16 82 32 34 68 20 C78 16 88 14 98 14 Z" fill="#F4747C"/>
+  <!-- Tres capas concéntricas de saco amniótico -->
+  <path d="M98 23 C132 21 160 46 165 80 C169 104 170 126 160 148 C148 172 124 184 96 182 C64 180 40 155 33 120 C27 84 42 42 74 28 C82 25 90 23 98 23 Z" fill="#556394"/>
+  <path d="M96 32 C126 31 148 53 152 84 C155 106 154 126 145 145 C135 164 115 173 92 171 C66 169 47 148 42 118 C37 86 50 49 77 36 C83 34 90 32 96 32 Z" fill="#424E7D"/>
+  <path d="M94 42 C119 41 137 60 140 87 C142 106 141 124 133 140 C124 155 107 162 89 160 C68 158 54 140 50 115 C46 89 57 58 79 46 C84 44 89 42 94 42 Z" fill="#313B66"/>
+  <!-- Lóbulo placentario derecho -->
+  <path d="M161 72 C175 82 178 118 164 142 C156 138 146 128 145 109 C144 91 153 77 161 72 Z" fill="#FF9D9D"/>
+  <path d="M161 78 C170 88 172 114 162 134 C155 130 149 121 149 108 C149 95 155 83 161 78 Z" fill="#FFB2AD"/>
+
+    <!-- Cordón umbilical -->
+    <path d="M104 112 C117 119 131 117 149 109" fill="none" stroke="#F48A84" stroke-width="4" stroke-linecap="round"/>
+    <!-- Embrión curvo en C -->
+    <path d="M84 89 C76 74 91 61 106 67 C118 72 119 86 111 94 C106 98 102 98 103 105 C104 114 108 122 100 127 C91 132 80 123 80 110 C80 100 86 96 84 89 Z" fill="#FFB7A3"/>
+    <path d="M89 104 C85 112 89 121 97 123 C93 119 91 111 93 104 Z" fill="#F29486"/>
+    <!-- Ojo y brote diminuto -->
+    <circle cx="105" cy="77" r="2.2" fill="#392829"/>
+    <circle cx="102" cy="100" r="3.2" fill="#FFA492"/>
+  
 </svg>
 ```
 
@@ -39,17 +50,31 @@ _Feto 1 mes_
 _Feto 2 meses_
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 2 meses">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M88 76 C84 62 98 54 110 60 C122 66 122 80 114 88 C108 94 102 92 98 86 C94 80 90 84 88 76 Z" fill="#FFB2A0"/>
-  <path d="M96 92 C90 104 96 118 108 120 C118 122 124 112 118 102 C112 94 102 90 96 92 Z" fill="#FFB2A0"/>
-  <circle cx="106" cy="66" r="2.4" fill="#3A2A2A"/>
-  <path d="M110 112 C120 118 132 116 138 110" stroke="#FFB2A0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">2 MONTHS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 205" width="200" height="205" role="img" aria-label="Feto 2 meses">
+    
+  <!-- Pared muscular uterina coral -->
+  <path d="M98 14 C138 12 170 40 176 76 C181 102 184 128 173 152 C160 180 132 194 98 192 C60 190 32 162 24 124 C16 82 32 34 68 20 C78 16 88 14 98 14 Z" fill="#F4747C"/>
+  <!-- Tres capas concéntricas de saco amniótico -->
+  <path d="M98 23 C132 21 160 46 165 80 C169 104 170 126 160 148 C148 172 124 184 96 182 C64 180 40 155 33 120 C27 84 42 42 74 28 C82 25 90 23 98 23 Z" fill="#556394"/>
+  <path d="M96 32 C126 31 148 53 152 84 C155 106 154 126 145 145 C135 164 115 173 92 171 C66 169 47 148 42 118 C37 86 50 49 77 36 C83 34 90 32 96 32 Z" fill="#424E7D"/>
+  <path d="M94 42 C119 41 137 60 140 87 C142 106 141 124 133 140 C124 155 107 162 89 160 C68 158 54 140 50 115 C46 89 57 58 79 46 C84 44 89 42 94 42 Z" fill="#313B66"/>
+  <!-- Lóbulo placentario derecho -->
+  <path d="M161 72 C175 82 178 118 164 142 C156 138 146 128 145 109 C144 91 153 77 161 72 Z" fill="#FF9D9D"/>
+  <path d="M161 78 C170 88 172 114 162 134 C155 130 149 121 149 108 C149 95 155 83 161 78 Z" fill="#FFB2AD"/>
+
+    <!-- Cordón umbilical -->
+    <path d="M108 118 C122 121 135 117 149 109" fill="none" stroke="#F48A84" stroke-width="4.2" stroke-linecap="round"/>
+    <!-- Cuerpo curvo -->
+    <path d="M77 92 C72 108 79 127 94 134 C104 139 113 133 111 122 C110 112 108 100 104 90 Z" fill="#FFB7A3"/>
+    <!-- Cabeza grande -->
+    <path d="M76 66 C73 48 89 40 105 46 C118 52 121 69 113 82 C107 91 93 93 83 86 C78 81 77 74 76 66 Z" fill="#FFB7A3"/>
+    <!-- Ojo cerrado y bracito/piernitas -->
+    <path d="M106 66 Q110 68 113 66" fill="none" stroke="#3B292A" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="109" cy="74" r="3.5" fill="#F5968A" opacity="0.65"/>
+    <path d="M98 96 C106 98 113 105 111 112 C108 116 101 113 96 108 Z" fill="#FFA492"/>
+    <path d="M96 130 C105 132 117 137 119 143 C115 147 104 143 96 138 Z" fill="#FFB7A3"/>
+    <path d="M90 132 C94 141 103 149 109 148 C110 143 103 136 96 131 Z" fill="#FFA492"/>
+  
 </svg>
 ```
 
@@ -57,19 +82,41 @@ _Feto 2 meses_
 
 _Feto 3 meses_
 
+Archivo principal en app: `public/month-3-fetus.svg`
+
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 3 meses">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M86 70 C82 56 96 48 108 54 C120 60 120 76 112 84 C104 90 94 86 88 78 Z" fill="#FFB2A0"/>
-  <path d="M92 86 C86 100 92 116 104 120 C114 123 120 112 114 100 C108 90 100 84 92 86 Z" fill="#FFB2A0"/>
-  <path d="M100 118 C96 128 104 136 112 132 C118 128 114 118 108 116 Z" fill="#FFB2A0"/>
-  <circle cx="104" cy="62" r="2.5" fill="#3A2A2A"/>
-  <path d="M112 108 C122 112 132 110 138 104" stroke="#FFB2A0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">3 MONTHS</text>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="150 110 1200 1265">
+<defs>
+	<linearGradient id="Gradient1" gradientUnits="userSpaceOnUse" x1="584.64" y1="501.151" x2="553.862" y2="502.001">
+		<stop class="stop0" offset="0" stop-opacity="1" stop-color="rgb(187,103,100)"/>
+		<stop class="stop1" offset="1" stop-opacity="1" stop-color="rgb(211,135,123)"/>
+	</linearGradient>
+	<linearGradient id="Gradient2" gradientUnits="userSpaceOnUse" x1="625.477" y1="764.131" x2="625.534" y2="796.987">
+		<stop class="stop0" offset="0" stop-opacity="1" stop-color="rgb(167,95,84)"/>
+		<stop class="stop1" offset="1" stop-opacity="1" stop-color="rgb(233,136,132)"/>
+	</linearGradient>
+</defs>
+<path transform="translate(0,0)" fill="rgb(236,129,126)" d="M 646.744 129.43 L 647.329 129.394 C 768.498 122.109 881.597 152.565 973.361 233.916 C 992.674 251.04 1010 270.282 1025.01 291.281 C 1041.56 314.329 1051.2 334.648 1065.12 359.025 C 1080.25 384.954 1096.03 410.499 1112.44 435.637 C 1140.35 477.666 1168.87 519.288 1197.98 560.491 C 1262.03 652.242 1327.11 747.318 1335.33 862.999 C 1344.08 986.176 1291.67 1107.99 1209.46 1198.05 C 1168.63 1242.78 1108.55 1283.63 1055.89 1314.2 C 1001.79 1343.87 922.452 1356.52 860.821 1359.8 C 818.522 1360.61 776.36 1358.13 734.832 1349.7 C 620.629 1326.53 454.453 1246.38 366.698 1169.99 C 250.884 1069.17 181.009 911.919 170.634 759.558 C 160.953 617.393 187.679 473.392 265.168 352.218 C 278.875 330.784 293.17 310.261 309.925 291.054 C 395.561 192.882 517.589 138.17 646.744 129.43 z"/>
+<path transform="translate(0,0)" fill="rgb(108,115,152)" d="M 954.967 727.615 C 976.624 689.918 1025.27 662.687 1068.26 660.952 C 1111.18 658.913 1153.09 674.371 1184.4 703.79 C 1243.14 758.002 1264.63 851.787 1267.36 928.568 C 1272.53 1024.44 1233.04 1125.42 1166.32 1195.47 C 971.271 1400.27 601.941 1330.26 409.523 1157 C 391.343 1140.63 363.213 1108.86 350.331 1088.12 C 283.282 978.667 243.012 834.382 239.921 706.006 C 236.233 552.886 257.019 398.022 369.607 284.326 C 444.189 209.01 505.943 174.95 612.576 171.497 C 711.233 168.328 807.159 204.196 879.535 271.314 C 914.23 303.993 944.614 343.981 965.236 387.068 C 1006.78 473.872 1012.41 600.601 942.345 674.759 C 934.907 682.539 927.542 690.456 920.305 698.315 C 897.626 722.944 930.271 755.135 906.833 777.249 L 906.241 778.52 L 906.161 780.424 C 903.344 782.517 887.087 783.544 881.618 784.502 C 882.625 788.099 882.83 790.142 885.809 792.488 C 891.219 794.272 891.743 793.428 897.147 796.614 C 905.828 796.708 919.786 790.221 922.775 790.258 C 933.846 780.838 938.511 759.278 944.804 746 C 948.418 738.374 950.285 734.817 954.967 727.615 z"/>
+<path transform="translate(0,0)" fill="rgb(77,86,130)" d="M 954.967 727.615 C 976.624 689.918 1025.27 662.687 1068.26 660.952 C 1111.18 658.913 1153.09 674.371 1184.4 703.79 C 1243.14 758.002 1264.63 851.787 1267.36 928.568 C 1272.53 1024.44 1233.04 1125.42 1166.32 1195.47 C 971.271 1400.27 601.941 1330.26 409.523 1157 C 391.343 1140.63 363.213 1108.86 350.331 1088.12 C 283.282 978.667 243.012 834.382 239.921 706.006 C 236.233 552.886 257.019 398.022 369.607 284.326 C 444.189 209.01 505.943 174.95 612.576 171.497 C 711.233 168.328 807.159 204.196 879.535 271.314 C 914.23 303.993 944.614 343.981 965.236 387.068 C 1006.78 473.872 1012.41 600.601 942.345 674.759 C 939.172 667.614 940.509 627.747 940.189 617.255 C 939.657 603.304 938.861 589.364 937.801 575.444 C 934.826 539.568 923.969 494.738 912.764 460.15 C 903.792 432.454 886.917 402.33 871.555 377.892 C 837.735 324.61 803.132 291.064 745.251 264.627 C 697.053 242.614 669.105 233.023 615.846 232.961 C 579.637 231.45 549.482 237.49 515.505 251.442 C 451.783 277.607 403.721 339.746 375.15 400.742 C 357.458 438.514 350.012 463.509 340.521 502.635 C 319.333 587.064 311.343 674.264 316.833 761.138 C 319.152 794.772 324.302 826.021 329.889 859.445 C 336.556 901.131 343.908 939.334 359.817 978.718 C 378.244 1024.34 404.226 1050.73 440.571 1081.73 C 485.911 1120.4 531.76 1147.03 586.317 1171.41 C 666.421 1206.36 752.061 1226.89 839.3 1232.08 C 860.973 1233.47 882.46 1234.55 904.137 1232.92 C 935.757 1230.76 966.876 1223.88 996.454 1212.49 C 1060.65 1187.86 1095.65 1147.96 1124.27 1085.63 C 1153.07 1022.9 1150.46 944.575 1125.87 880.523 C 1108.84 836.165 1070.37 777.94 1026.16 756.322 C 1000.53 745.134 981.976 742.171 954.967 727.615 z"/>
+<path transform="translate(0,0)" fill="rgb(241,165,154)" d="M 888.952 774.781 C 893.005 775.807 894.305 776.37 898.479 775.297 C 902.203 774.764 903.672 774.478 906.833 777.249 L 906.241 778.52 L 906.161 780.424 C 903.344 782.517 887.087 783.544 881.618 784.502 C 882.625 788.099 882.83 790.142 885.809 792.488 C 891.219 794.272 891.743 793.428 897.147 796.614 C 905.828 796.708 919.786 790.221 922.775 790.258 C 911.807 799.24 904.808 797.528 890.744 798.697 C 887.715 798.248 887.544 798.248 884.883 796.817 C 881.072 810.256 861.79 806.702 854.729 793.053 L 849.245 793.138 L 846.835 791.409 C 846.998 785.972 846.312 784.093 849.146 779.348 L 850.192 778.847 L 855.795 779.012 C 860.834 779.348 870.004 777.157 877.655 777.083 C 883.271 776.865 884.833 777.551 888.952 774.781 z"/>
+<path transform="translate(0,0)" fill="rgb(108,115,152)" d="M 854.729 793.053 C 856.888 790.203 856.334 789.996 859.136 788.919 C 863.799 791.363 862.143 794.371 866.49 796.092 C 870.426 792.897 865.949 793.083 870.503 790.405 C 876.501 792.108 872.914 795.197 878.506 796.919 L 879.976 795.981 L 880.83 791.55 L 882.236 791.636 L 884.883 796.817 C 881.072 810.256 861.79 806.702 854.729 793.053 z"/>
+<path transform="translate(0,0)" fill="rgb(117,122,156)" d="M 888.952 774.781 C 893.005 775.807 894.305 776.37 898.479 775.297 C 902.203 774.764 903.672 774.478 906.833 777.249 L 906.241 778.52 C 898.804 782.399 885.274 779.271 877.655 777.083 C 883.271 776.865 884.833 777.551 888.952 774.781 z"/>
+<path transform="translate(0,0)" fill="rgb(241,165,154)" d="M 782.687 827.883 C 790.849 802.319 821.546 775.722 849.146 779.348 C 846.312 784.093 846.998 785.972 846.835 791.409 C 815.574 791.256 801.823 810.389 782.687 827.883 z"/>
+<path transform="translate(0,0)" fill="rgb(140,140,172)" d="M 850.192 778.847 C 854.286 768.226 868.679 764.961 878.464 762.258 C 886.199 765.324 891.992 770.25 898.479 775.297 C 894.305 776.37 893.005 775.807 888.952 774.781 C 884.833 777.551 883.271 776.865 877.655 777.083 C 870.004 777.157 860.834 779.348 855.795 779.012 L 850.192 778.847 z"/>
+<path transform="translate(0,0)" fill="rgb(77,86,130)" d="M 855.795 779.012 C 862.224 769.31 879.431 769.855 888.952 774.781 C 884.833 777.551 883.271 776.865 877.655 777.083 C 870.004 777.157 860.834 779.348 855.795 779.012 z"/>
+<path transform="translate(0,0)" fill="rgb(140,140,172)" d="M 849.245 793.138 L 854.729 793.053 C 861.79 806.702 881.072 810.256 884.883 796.817 C 887.544 798.248 887.715 798.248 890.744 798.697 C 882.837 810.974 876.144 812.367 862.103 812.038 C 853.077 806.308 852.563 803.073 849.245 793.138 z"/>
+<path transform="translate(0,0)" fill="rgb(241,165,154)" d="M 959.946 1190.28 C 925.2 1172.13 940.048 1138.75 918.273 1115.55 C 877.716 1075.09 806.118 1103.31 757.97 1110.42 C 664.399 1125.31 548.256 1098.02 483.511 1024.76 C 377.285 904.563 395.7 716.086 419.549 569.294 C 428.118 516.554 434.679 464.05 453.66 413.825 C 481.185 340.993 541.668 272.317 626.059 278.21 C 682.426 282.927 753.679 317.53 791.307 359.245 C 843.821 417.462 828.527 514.455 780.825 570.573 C 771.017 583.705 757.221 597.748 750.056 612.539 C 732.239 649.32 740.46 703.229 683.902 699.501 C 688.851 712.643 694.778 725.397 701.633 737.654 C 705.643 744.419 707.885 747.06 713.169 752.926 L 715.097 753.503 C 723.061 739.598 721.435 723.707 720.967 707.582 C 728.013 713.818 742.326 735.818 751.76 731.314 C 756.47 719.533 757.68 689.622 765.955 682.262 L 768.063 681.899 C 772.795 685.806 771.35 701.934 770.962 708.129 C 775.925 703.633 790.226 689.564 795.621 688.588 C 799.305 693.917 788.605 716.73 786.118 723.133 C 788.7 722.677 789.338 720.494 792.642 719.253 C 799.841 716.549 807.15 714.01 814.379 711.376 C 807.772 726.03 800.463 737.64 787.82 747.778 C 796.804 745.676 804.842 745.188 814.007 744.398 C 799.781 757.674 794.901 755.618 777.807 762.992 C 766.424 767.903 751.675 780.955 743.423 790.628 L 744.806 791.757 C 771.945 814.927 832.903 880.186 838.594 916.708 C 849.274 937.872 845.058 948.421 845.983 971.553 C 846.165 976.092 845.608 980.956 847.324 985.101 L 845.901 1015.13 C 894.972 1014.18 930.454 1027.51 958.071 1071.45 C 965.51 1083.28 975.982 1105.9 988.864 1112.84 C 1007.04 1121.27 1031.25 1110.51 1048.93 1120.76 C 1058.47 1126.3 1055.32 1142.56 1049 1149.88 C 1028.58 1173.51 989.776 1185.61 959.946 1190.28 z"/>
+<path transform="translate(0,0)" fill="rgb(239,149,144)" d="M 589.664 630.391 C 606.947 650.149 622.784 669.214 645.638 683.321 C 657.955 690.923 674.07 689.111 683.902 699.501 C 688.851 712.643 694.778 725.397 701.633 737.654 C 691.778 738.126 676.548 746.756 667.757 743.614 C 606.837 721.84 598.946 688.295 589.664 630.391 z"/>
+<path transform="translate(0,0)" fill="url(#Gradient2)" d="M 703.564 763.226 L 704.405 765.3 C 688.974 776.862 664.639 785.987 646.643 793.071 C 626.038 801.182 598.182 800.071 576.327 798.542 C 570.488 798.134 549.821 793.976 546.313 789.502 C 546.759 789.084 547.205 788.666 547.651 788.248 C 554.883 789.042 568.984 790.478 575.639 790.93 C 586.679 791.704 597.752 791.896 608.812 791.503 C 640.429 790.138 677.082 781.136 703.564 763.226 z"/>
+<path transform="translate(0,0)" fill="rgb(173,92,89)" d="M 743.423 790.628 L 744.806 791.757 C 699.194 841.447 644.663 870.113 575.73 867.217 C 569.598 866.96 561.541 867.457 555.901 865.03 L 555.392 863.619 C 556.71 863.108 570.095 864.282 572.984 864.453 C 623.593 867.45 677.398 850.163 715.484 816.418 C 724.998 807.987 734.07 799.136 743.423 790.628 z"/>
+<path transform="translate(0,0)" fill="rgb(236,129,126)" d="M 713.169 752.926 L 715.097 753.503 C 712.33 758.086 708.637 762.021 704.405 765.3 L 703.564 763.226 C 707.243 759.713 709.828 756.769 713.169 752.926 z"/>
+<path transform="translate(0,0)" fill="url(#Gradient1)" d="M 573.012 477.094 C 577.14 477.088 580.149 476.802 583.981 478.465 L 583.781 479.689 C 579.702 481.565 575.491 481.018 570.953 480.893 C 564.57 489.641 561.015 494.133 557.416 504.584 C 560.905 515.309 563.13 517.121 572.486 522.511 C 573.928 523.897 573.851 524.042 574.959 525.76 L 574.366 526.665 C 547.456 525.31 545.673 488.232 573.012 477.094 z"/>
+<path transform="translate(0,0)" fill="rgb(5,1,0)" d="M 669.302 556.546 C 676.724 557.375 680.756 566.112 687.702 568.563 C 693.05 570.45 703.291 567.812 708.135 569.523 L 708.486 572.272 C 695.069 582.679 673.141 570.852 669.302 556.546 z"/>
+<path transform="translate(0,0)" fill="rgb(239,149,144)" d="M 838.594 916.708 C 885.248 906.91 940.28 927.06 972.613 962.594 C 986.553 979.589 993.65 998.46 1011.95 1011.6 C 1025.94 1021.66 1060.15 1009.15 1065.33 1026.97 C 1073.08 1053.63 987.976 1084.35 974.088 1069.27 C 946.348 1039.15 929.407 992.848 882.462 985.711 C 872.034 984.14 858.735 984.849 847.324 985.101 C 845.608 980.956 846.165 976.092 845.983 971.553 C 845.058 948.421 849.274 937.872 838.594 916.708 z"/>
+<path transform="translate(0,0)" fill="rgb(117,122,156)" d="M 1003.16 816.861 C 1019.77 818.811 1023.77 824.257 1034.72 836.293 C 1025.11 846.781 1019.49 852.266 1008.19 861.105 C 1014.76 861.493 1026.04 861.25 1027.3 869.01 C 1026.09 872.462 1023.61 873.69 1020.56 875.95 C 1000.81 890.851 992.368 880.153 982.175 860.896 C 978.311 853.595 978.863 847.782 979.165 839.761 C 983.704 832.003 995.443 821.223 1003.16 816.861 z"/>
+<path transform="translate(0,0)" fill="rgb(117,122,156)" d="M 910.453 832.32 C 912.847 832.157 925.238 830.845 926.162 833.075 C 930.222 842.866 928.046 856.309 928.104 866.813 C 928.126 870.781 927.75 871.538 925.148 873.874 C 913.467 866.542 921.515 849.044 918.196 838.746 C 917.243 835.788 912.323 837.287 909.465 833.573 L 910.453 832.32 z"/>
+<path transform="translate(0,0)" fill="rgb(239,149,144)" d="M 1045.61 430.108 C 1046.41 430.211 1047.21 430.323 1048.01 430.446 C 1056.01 431.675 1073.18 437.613 1077.97 444.14 C 1098.56 472.231 1111.3 509.194 1130.24 538.881 C 1142.68 558.362 1158.34 572.523 1171.43 590.882 C 1179.37 602.015 1188.92 612.767 1186.25 627.009 C 1184.2 637.948 1177.63 644.722 1168.99 650.796 C 1159.83 651.62 1151.95 651.993 1142.75 652.259 C 1113.79 653.497 1093.9 646.081 1066.64 640.959 C 1057.68 639.275 1029.34 639.752 1018.34 639.506 C 1009.4 631.91 1005.73 627.167 1001.29 616.44 C 1003.24 609.935 1008.39 598.484 1009.21 592.35 C 1015.1 548.24 1011.39 503.076 1018.72 459.372 C 1021.02 445.601 1032.22 433.76 1045.61 430.108 z"/>
 </svg>
 ```
 
@@ -78,19 +125,36 @@ _Feto 3 meses_
 _Feto 4 meses_
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 4 meses">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M84 64 C80 50 94 42 106 48 C118 54 118 70 110 78 C102 84 90 80 84 72 Z" fill="#FFB2A0"/>
-  <path d="M90 80 C84 94 90 112 102 116 C112 119 118 108 112 96 C106 86 98 78 90 80 Z" fill="#FFB2A0"/>
-  <path d="M100 112 C96 124 104 134 114 130 C122 126 118 114 110 112 Z" fill="#FFB2A0"/>
-  <path d="M88 92 C80 102 84 116 94 118 C102 119 104 110 100 102 Z" fill="#FFA58F"/>
-  <circle cx="102" cy="58" r="2.5" fill="#3A2A2A"/>
-  <path d="M108 100 C118 106 130 104 136 98" stroke="#FFB2A0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">4 MONTHS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 205" width="200" height="205" role="img" aria-label="Feto 4 meses">
+    
+  <!-- Pared muscular uterina coral -->
+  <path d="M98 14 C138 12 170 40 176 76 C181 102 184 128 173 152 C160 180 132 194 98 192 C60 190 32 162 24 124 C16 82 32 34 68 20 C78 16 88 14 98 14 Z" fill="#F4747C"/>
+  <!-- Tres capas concéntricas de saco amniótico -->
+  <path d="M98 23 C132 21 160 46 165 80 C169 104 170 126 160 148 C148 172 124 184 96 182 C64 180 40 155 33 120 C27 84 42 42 74 28 C82 25 90 23 98 23 Z" fill="#556394"/>
+  <path d="M96 32 C126 31 148 53 152 84 C155 106 154 126 145 145 C135 164 115 173 92 171 C66 169 47 148 42 118 C37 86 50 49 77 36 C83 34 90 32 96 32 Z" fill="#424E7D"/>
+  <path d="M94 42 C119 41 137 60 140 87 C142 106 141 124 133 140 C124 155 107 162 89 160 C68 158 54 140 50 115 C46 89 57 58 79 46 C84 44 89 42 94 42 Z" fill="#313B66"/>
+  <!-- Lóbulo placentario derecho -->
+  <path d="M161 72 C175 82 178 118 164 142 C156 138 146 128 145 109 C144 91 153 77 161 72 Z" fill="#FF9D9D"/>
+  <path d="M161 78 C170 88 172 114 162 134 C155 130 149 121 149 108 C149 95 155 83 161 78 Z" fill="#FFB2AD"/>
+
+    <!-- Cordón umbilical -->
+    <path d="M112 114 C126 118 139 115 149 109" fill="none" stroke="#F48A84" stroke-width="4.4" stroke-linecap="round"/>
+    <!-- Piernita posterior -->
+    <path d="M96 124 C108 128 118 137 113 148 C108 153 98 148 93 139 Z" fill="#F59A89"/>
+    <!-- Torso -->
+    <path d="M74 86 C68 105 74 127 89 135 C103 141 114 131 113 116 C112 103 108 90 102 83 Z" fill="#FFB7A3"/>
+    <!-- Pierna delantera flexionada con piecito -->
+    <path d="M88 125 C103 127 116 134 114 146 C112 154 102 155 96 149 C99 144 102 139 92 135 Z" fill="#FFB7A3"/>
+    <!-- Cabeza y perfil facial definido -->
+    <path d="M72 60 C71 42 88 33 104 40 C116 46 121 58 119 67 C122 69 122 72 119 74 C118 79 114 84 104 86 C92 88 76 80 72 60 Z" fill="#FFB7A3"/>
+    <!-- Cejas, ojo cerrado, mejilla, oreja -->
+    <path d="M106 54 Q110 52 114 54" fill="none" stroke="#9B665D" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M107 60 Q111 62 115 60" fill="none" stroke="#3B292A" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="109" cy="68" r="4.2" fill="#F48E83" opacity="0.7"/>
+    <path d="M89 63 C85 65 86 71 90 72" fill="none" stroke="#E8897C" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Manos dobladas hacia el pecho/mentón -->
+    <path d="M90 91 C99 95 113 94 117 87 C120 92 115 101 104 103 C96 104 90 99 88 95 Z" fill="#FFA692"/>
+  
 </svg>
 ```
 
@@ -99,19 +163,41 @@ _Feto 4 meses_
 _Feto 5 meses_
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 5 meses">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M82 60 C78 46 92 38 104 44 C116 50 116 66 108 74 C100 80 88 76 82 68 Z" fill="#FFB2A0"/>
-  <path d="M88 76 C82 90 88 108 100 112 C110 115 116 104 110 92 C104 82 96 74 88 76 Z" fill="#FFB2A0"/>
-  <path d="M98 110 C94 122 102 132 112 128 C120 124 116 112 108 110 Z" fill="#FFB2A0"/>
-  <path d="M86 88 C78 98 82 112 92 114 C100 115 102 106 98 98 Z" fill="#FFA58F"/>
-  <circle cx="100" cy="54" r="2.5" fill="#3A2A2A"/>
-  <path d="M106 96 C116 102 128 100 134 94" stroke="#FFB2A0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">5 MONTHS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 205" width="200" height="205" role="img" aria-label="Feto 5 meses">
+    
+  <!-- Pared muscular uterina coral -->
+  <path d="M98 14 C138 12 170 40 176 76 C181 102 184 128 173 152 C160 180 132 194 98 192 C60 190 32 162 24 124 C16 82 32 34 68 20 C78 16 88 14 98 14 Z" fill="#F4747C"/>
+  <!-- Tres capas concéntricas de saco amniótico -->
+  <path d="M98 23 C132 21 160 46 165 80 C169 104 170 126 160 148 C148 172 124 184 96 182 C64 180 40 155 33 120 C27 84 42 42 74 28 C82 25 90 23 98 23 Z" fill="#556394"/>
+  <path d="M96 32 C126 31 148 53 152 84 C155 106 154 126 145 145 C135 164 115 173 92 171 C66 169 47 148 42 118 C37 86 50 49 77 36 C83 34 90 32 96 32 Z" fill="#424E7D"/>
+  <path d="M94 42 C119 41 137 60 140 87 C142 106 141 124 133 140 C124 155 107 162 89 160 C68 158 54 140 50 115 C46 89 57 58 79 46 C84 44 89 42 94 42 Z" fill="#313B66"/>
+  <!-- Lóbulo placentario derecho -->
+  <path d="M161 72 C175 82 178 118 164 142 C156 138 146 128 145 109 C144 91 153 77 161 72 Z" fill="#FF9D9D"/>
+  <path d="M161 78 C170 88 172 114 162 134 C155 130 149 121 149 108 C149 95 155 83 161 78 Z" fill="#FFB2AD"/>
+
+    <!-- Cordón umbilical -->
+    <path d="M105 115 C121 120 137 117 149 109" fill="none" stroke="#F48A84" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Piernas cruzadas -->
+    <path d="M76 123 C73 140 85 154 102 152 C111 151 116 144 112 138 C104 139 94 135 88 125 Z" fill="#F59A89"/>
+    <path d="M108 122 C116 135 112 150 96 153 C86 154 80 148 84 141 C93 141 100 135 102 125 Z" fill="#FFB7A3"/>
+    <!-- Torso 3/4 -->
+    <path d="M74 84 C68 102 72 126 89 132 C106 136 116 122 114 102 C113 90 107 82 99 81 Z" fill="#FFB7A3"/>
+    <!-- Cabeza redonda 3/4 -->
+    <circle cx="94" cy="60" r="24" fill="#FFB7A3"/>
+    <!-- Orejitas -->
+    <circle cx="71" cy="62" r="4.5" fill="#F59A89"/>
+    <circle cx="116" cy="63" r="4" fill="#F59A89"/>
+    <!-- Cejas, ojos felices cerrados, naricita, sonrisa y chapas -->
+    <path d="M83 54 Q87 51 91 54 M101 54 Q105 51 109 54" fill="none" stroke="#8C5951" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M83 61 Q87 64 91 61 M101 61 Q105 64 109 61" fill="none" stroke="#3B292A" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M95 64 Q97 66 95 67" fill="none" stroke="#DE7E73" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M91 71 Q96 74 101 71" fill="none" stroke="#C96B62" stroke-width="1.4" stroke-linecap="round"/>
+    <circle cx="82" cy="67" r="4" fill="#F48E83" opacity="0.65"/>
+    <circle cx="109" cy="67" r="4" fill="#F48E83" opacity="0.65"/>
+    <!-- Manos sobre el pecho -->
+    <path d="M77 91 C82 99 90 105 97 101 C99 97 92 92 85 88 Z" fill="#FFA492"/>
+    <path d="M111 91 C107 99 100 105 93 102 C91 98 98 92 104 88 Z" fill="#FFB7A3"/>
+  
 </svg>
 ```
 
@@ -120,19 +206,34 @@ _Feto 5 meses_
 _Feto 6 meses_
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 6 meses">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M80 56 C76 42 90 34 102 40 C114 46 114 62 106 70 C98 76 86 72 80 64 Z" fill="#FFB2A0"/>
-  <path d="M86 72 C80 86 86 104 98 108 C108 111 114 100 108 88 C102 78 94 70 86 72 Z" fill="#FFB2A0"/>
-  <path d="M96 106 C92 118 100 128 110 124 C118 120 114 108 106 106 Z" fill="#FFB2A0"/>
-  <path d="M84 84 C76 94 80 108 90 110 C98 111 100 102 96 94 Z" fill="#FFA58F"/>
-  <circle cx="98" cy="50" r="2.6" fill="#3A2A2A"/>
-  <path d="M104 92 C114 98 126 96 132 90" stroke="#FFB2A0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">6 MONTHS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 205" width="200" height="205" role="img" aria-label="Feto 6 meses">
+    
+  <!-- Pared muscular uterina coral -->
+  <path d="M98 14 C138 12 170 40 176 76 C181 102 184 128 173 152 C160 180 132 194 98 192 C60 190 32 162 24 124 C16 82 32 34 68 20 C78 16 88 14 98 14 Z" fill="#F4747C"/>
+  <!-- Tres capas concéntricas de saco amniótico -->
+  <path d="M98 23 C132 21 160 46 165 80 C169 104 170 126 160 148 C148 172 124 184 96 182 C64 180 40 155 33 120 C27 84 42 42 74 28 C82 25 90 23 98 23 Z" fill="#556394"/>
+  <path d="M96 32 C126 31 148 53 152 84 C155 106 154 126 145 145 C135 164 115 173 92 171 C66 169 47 148 42 118 C37 86 50 49 77 36 C83 34 90 32 96 32 Z" fill="#424E7D"/>
+  <path d="M94 42 C119 41 137 60 140 87 C142 106 141 124 133 140 C124 155 107 162 89 160 C68 158 54 140 50 115 C46 89 57 58 79 46 C84 44 89 42 94 42 Z" fill="#313B66"/>
+  <!-- Lóbulo placentario derecho -->
+  <path d="M161 72 C175 82 178 118 164 142 C156 138 146 128 145 109 C144 91 153 77 161 72 Z" fill="#FF9D9D"/>
+  <path d="M161 78 C170 88 172 114 162 134 C155 130 149 121 149 108 C149 95 155 83 161 78 Z" fill="#FFB2AD"/>
+
+    <!-- Cordón umbilical -->
+    <path d="M112 117 C126 120 139 116 149 109" fill="none" stroke="#F48A84" stroke-width="4.6" stroke-linecap="round"/>
+    <!-- Pierna trasera y delantera recogidas hacia el abdomen -->
+    <path d="M90 124 C104 121 120 127 119 141 C118 151 106 156 97 150 C103 144 106 136 93 132 Z" fill="#F59A89"/>
+    <path d="M84 123 C101 119 116 125 117 140 C117 151 105 157 94 152 C88 148 92 141 99 138 C102 135 94 132 85 132 Z" fill="#FFB7A3"/>
+    <!-- Torso robusto -->
+    <path d="M68 83 C59 104 65 131 85 137 C101 141 114 127 113 108 C112 94 105 82 95 79 Z" fill="#FFB7A3"/>
+    <!-- Cabeza inclinada al frente -->
+    <path d="M68 57 C67 38 86 29 104 36 C117 42 122 57 119 70 C116 79 106 84 93 83 C79 82 70 71 68 57 Z" fill="#FFB7A3"/>
+    <path d="M107 52 Q111 50 115 52" fill="none" stroke="#8C5951" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M107 58 Q112 61 116 58" fill="none" stroke="#3B292A" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="109" cy="66" r="4.5" fill="#F48E83" opacity="0.72"/>
+    <path d="M87 60 C83 62 84 69 88 70" fill="none" stroke="#E8897C" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Brazo doblado cerca del rostro -->
+    <path d="M86 89 C97 94 111 90 115 80 C119 86 115 98 103 102 C93 104 85 98 83 92 Z" fill="#FFA492"/>
+  
 </svg>
 ```
 
@@ -141,19 +242,40 @@ _Feto 6 meses_
 _Feto 7 meses_
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 7 meses">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M78 54 C74 40 88 32 100 38 C112 44 112 60 104 68 C96 74 84 70 78 62 Z" fill="#FFB2A0"/>
-  <path d="M84 70 C78 84 84 102 96 106 C106 109 112 98 106 86 C100 76 92 68 84 70 Z" fill="#FFB2A0"/>
-  <path d="M94 104 C90 116 98 126 108 122 C116 118 112 106 104 104 Z" fill="#FFB2A0"/>
-  <path d="M82 82 C74 92 78 106 88 108 C96 109 98 100 94 92 Z" fill="#FFA58F"/>
-  <circle cx="96" cy="48" r="2.6" fill="#3A2A2A"/>
-  <path d="M102 90 C112 96 124 94 130 88" stroke="#FFB2A0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">7 MONTHS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 205" width="200" height="205" role="img" aria-label="Feto 7 meses">
+    
+  <!-- Pared muscular uterina coral -->
+  <path d="M98 14 C138 12 170 40 176 76 C181 102 184 128 173 152 C160 180 132 194 98 192 C60 190 32 162 24 124 C16 82 32 34 68 20 C78 16 88 14 98 14 Z" fill="#F4747C"/>
+  <!-- Tres capas concéntricas de saco amniótico -->
+  <path d="M98 23 C132 21 160 46 165 80 C169 104 170 126 160 148 C148 172 124 184 96 182 C64 180 40 155 33 120 C27 84 42 42 74 28 C82 25 90 23 98 23 Z" fill="#556394"/>
+  <path d="M96 32 C126 31 148 53 152 84 C155 106 154 126 145 145 C135 164 115 173 92 171 C66 169 47 148 42 118 C37 86 50 49 77 36 C83 34 90 32 96 32 Z" fill="#424E7D"/>
+  <path d="M94 42 C119 41 137 60 140 87 C142 106 141 124 133 140 C124 155 107 162 89 160 C68 158 54 140 50 115 C46 89 57 58 79 46 C84 44 89 42 94 42 Z" fill="#313B66"/>
+  <!-- Lóbulo placentario derecho -->
+  <path d="M161 72 C175 82 178 118 164 142 C156 138 146 128 145 109 C144 91 153 77 161 72 Z" fill="#FF9D9D"/>
+  <path d="M161 78 C170 88 172 114 162 134 C155 130 149 121 149 108 C149 95 155 83 161 78 Z" fill="#FFB2AD"/>
+
+    <!-- Cordón umbilical -->
+    <path d="M106 118 C122 121 138 117 149 109" fill="none" stroke="#F48A84" stroke-width="4.8" stroke-linecap="round"/>
+    <!-- Piernitas regordetas cruzadas -->
+    <path d="M71 120 C67 140 82 156 102 154 C113 153 119 145 114 137 C104 139 91 135 84 123 Z" fill="#F59A89"/>
+    <path d="M109 119 C119 134 114 152 95 155 C84 156 77 149 82 141 C92 142 101 134 103 123 Z" fill="#FFB7A3"/>
+    <!-- Torso -->
+    <path d="M68 82 C61 104 66 129 87 135 C108 140 120 124 118 101 C116 88 109 80 99 78 Z" fill="#FFB7A3"/>
+    <!-- Cabeza grande -->
+    <circle cx="93" cy="56" r="26" fill="#FFB7A3"/>
+    <circle cx="68" cy="58" r="5" fill="#F59A89"/>
+    <circle cx="118" cy="59" r="4.5" fill="#F59A89"/>
+    <!-- Expresión apacible -->
+    <path d="M82 50 Q86 47 90 50 M101 50 Q105 47 109 50" fill="none" stroke="#8C5951" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M82 57 Q86 60 90 57 M101 57 Q105 60 109 57" fill="none" stroke="#3B292A" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M95 61 Q97 63 95 64" fill="none" stroke="#DE7E73" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M90 68 Q95 72 101 68" fill="none" stroke="#C96B62" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="80" cy="64" r="4.5" fill="#F48E83" opacity="0.68"/>
+    <circle cx="110" cy="64" r="4.5" fill="#F48E83" opacity="0.68"/>
+    <!-- Brazos doblados sobre el abdomen -->
+    <path d="M71 89 C77 100 88 106 97 101 C98 96 90 90 81 86 Z" fill="#FFA492"/>
+    <path d="M115 89 C110 100 101 106 93 102 C92 97 100 90 108 86 Z" fill="#FFB7A3"/>
+  
 </svg>
 ```
 
@@ -162,19 +284,36 @@ _Feto 7 meses_
 _Feto 8 meses_
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 8 meses">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M76 52 C72 38 86 30 98 36 C110 42 110 58 102 66 C94 72 82 68 76 60 Z" fill="#FFB2A0"/>
-  <path d="M82 68 C76 82 82 100 94 104 C104 107 110 96 104 84 C98 74 90 66 82 68 Z" fill="#FFB2A0"/>
-  <path d="M92 102 C88 114 96 124 106 120 C114 116 110 104 102 102 Z" fill="#FFB2A0"/>
-  <path d="M80 80 C72 90 76 104 86 106 C94 107 96 98 92 90 Z" fill="#FFA58F"/>
-  <circle cx="94" cy="46" r="2.6" fill="#3A2A2A"/>
-  <path d="M100 88 C110 94 122 92 128 86" stroke="#FFB2A0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">8 MONTHS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 205" width="200" height="205" role="img" aria-label="Feto 8 meses">
+    
+  <!-- Pared muscular uterina coral -->
+  <path d="M98 14 C138 12 170 40 176 76 C181 102 184 128 173 152 C160 180 132 194 98 192 C60 190 32 162 24 124 C16 82 32 34 68 20 C78 16 88 14 98 14 Z" fill="#F4747C"/>
+  <!-- Tres capas concéntricas de saco amniótico -->
+  <path d="M98 23 C132 21 160 46 165 80 C169 104 170 126 160 148 C148 172 124 184 96 182 C64 180 40 155 33 120 C27 84 42 42 74 28 C82 25 90 23 98 23 Z" fill="#556394"/>
+  <path d="M96 32 C126 31 148 53 152 84 C155 106 154 126 145 145 C135 164 115 173 92 171 C66 169 47 148 42 118 C37 86 50 49 77 36 C83 34 90 32 96 32 Z" fill="#424E7D"/>
+  <path d="M94 42 C119 41 137 60 140 87 C142 106 141 124 133 140 C124 155 107 162 89 160 C68 158 54 140 50 115 C46 89 57 58 79 46 C84 44 89 42 94 42 Z" fill="#313B66"/>
+  <!-- Lóbulo placentario derecho -->
+  <path d="M161 72 C175 82 178 118 164 142 C156 138 146 128 145 109 C144 91 153 77 161 72 Z" fill="#FF9D9D"/>
+  <path d="M161 78 C170 88 172 114 162 134 C155 130 149 121 149 108 C149 95 155 83 161 78 Z" fill="#FFB2AD"/>
+
+    <!-- Cordón umbilical -->
+    <path d="M110 116 C125 121 139 116 149 109" fill="none" stroke="#F48A84" stroke-width="5" stroke-linecap="round"/>
+    <!-- Piernas muy flexionadas -->
+    <path d="M86 121 C104 114 123 121 124 138 C124 150 110 158 96 154 C99 146 105 137 90 132 Z" fill="#F59A89"/>
+    <path d="M78 122 C99 114 120 120 122 138 C123 151 108 159 93 154 C85 150 90 142 98 139 C104 136 96 130 82 132 Z" fill="#FFB7A3"/>
+    <!-- Torso grande -->
+    <path d="M62 80 C52 104 59 135 83 141 C103 145 117 130 116 106 C115 90 106 78 94 75 Z" fill="#FFB7A3"/>
+    <!-- Cabeza grande de perfil -->
+    <path d="M62 55 C61 34 83 24 103 32 C117 38 123 53 120 67 C118 77 108 83 92 82 C75 81 64 69 62 55 Z" fill="#FFB7A3"/>
+    <!-- Cabello sutil, ceja, ojo, mejilla y oreja -->
+    <path d="M67 42 Q80 30 98 33" fill="none" stroke="#5D3D38" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M107 49 Q111 47 115 49" fill="none" stroke="#8C5951" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M108 55 Q112 58 116 55" fill="none" stroke="#3B292A" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="109" cy="64" r="4.8" fill="#F48E83" opacity="0.74"/>
+    <path d="M84 57 C79 59 80 68 85 69" fill="none" stroke="#E8897C" stroke-width="1.7" stroke-linecap="round"/>
+    <!-- Brazo y manita junto al mentón -->
+    <path d="M81 88 C94 94 109 89 114 77 C119 84 114 99 100 103 C89 105 80 99 77 92 Z" fill="#FFA492"/>
+  
 </svg>
 ```
 
@@ -182,20 +321,112 @@ _Feto 8 meses_
 
 _Feto 9 meses_
 
+Archivo principal en app: `public/month-9-fetus.svg` (versión atlas en `MONTH_FETUS_INNER[9]`)
+
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220" role="img" aria-label="Feto 9 meses">
-  <ellipse cx="100" cy="100" rx="88" ry="82" fill="#FF6B6B"/>
-  <ellipse cx="100" cy="100" rx="76" ry="70" fill="#46508C"/>
-  <ellipse cx="100" cy="100" rx="60" ry="55" fill="#5F699D"/>
-  <ellipse cx="138" cy="105" rx="28" ry="26" fill="#FF9E9E" opacity="0.9"/>
-  <ellipse cx="136" cy="106" rx="18" ry="17" fill="#FFB2A0"/>
-  <path d="M74 50 C70 36 84 28 96 34 C108 40 108 56 100 64 C92 70 80 66 74 58 Z" fill="#FFB2A0"/>
-  <path d="M80 66 C74 80 80 98 92 102 C102 105 108 94 102 82 C96 72 88 64 80 66 Z" fill="#FFB2A0"/>
-  <path d="M90 100 C86 112 94 122 104 118 C112 114 108 102 100 100 Z" fill="#FFB2A0"/>
-  <path d="M78 78 C70 88 74 102 84 104 C92 105 94 96 90 88 Z" fill="#FFA58F"/>
-  <path d="M78 44 C82 38 92 36 98 40" stroke="#3A2A2A" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <circle cx="92" cy="44" r="2.6" fill="#3A2A2A"/>
-  <path d="M98 86 C108 92 120 90 126 84" stroke="#FFB2A0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-  <text x="100" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF6B6B">9 MONTHS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1392 1552">
+<defs>
+	<linearGradient id="Gradient1" gradientUnits="userSpaceOnUse" x1="645.926" y1="991.263" x2="661.129" y2="1007.52">
+		<stop class="stop0" offset="0" stop-opacity="1" stop-color="rgb(0,1,0)"/>
+		<stop class="stop1" offset="1" stop-opacity="1" stop-color="rgb(22,1,1)"/>
+	</linearGradient>
+	<linearGradient id="Gradient2" gradientUnits="userSpaceOnUse" x1="424.146" y1="539.695" x2="419.854" y2="549.305">
+		<stop class="stop0" offset="0" stop-opacity="1" stop-color="rgb(173,102,86)"/>
+		<stop class="stop1" offset="1" stop-opacity="1" stop-color="rgb(229,122,122)"/>
+	</linearGradient>
+	<linearGradient id="Gradient3" gradientUnits="userSpaceOnUse" x1="586.585" y1="459.746" x2="606.98" y2="466.439">
+		<stop class="stop0" offset="0" stop-opacity="1" stop-color="rgb(171,95,85)"/>
+		<stop class="stop1" offset="1" stop-opacity="1" stop-color="rgb(219,121,114)"/>
+	</linearGradient>
+	<linearGradient id="Gradient4" gradientUnits="userSpaceOnUse" x1="628.054" y1="705.368" x2="623.75" y2="717.717">
+		<stop class="stop0" offset="0" stop-opacity="1" stop-color="rgb(198,97,91)"/>
+		<stop class="stop1" offset="1" stop-opacity="1" stop-color="rgb(213,128,115)"/>
+	</linearGradient>
+	<linearGradient id="Gradient5" gradientUnits="userSpaceOnUse" x1="688.889" y1="887.219" x2="638.189" y2="734.573">
+		<stop class="stop0" offset="0" stop-opacity="1" stop-color="rgb(233,136,130)"/>
+		<stop class="stop1" offset="1" stop-opacity="1" stop-color="rgb(243,169,155)"/>
+	</linearGradient>
+</defs>
+<path transform="translate(0,0)" fill="rgb(235,129,126)" d="M 678.832 46.4373 C 867.095 40.7978 1042.63 137.47 1086.7 329.201 C 1105.39 402.896 1099.93 481.368 1107.8 555.909 C 1116.86 641.739 1135.39 723.316 1131.29 810.634 C 1129.66 845.223 1131.31 874.86 1122.09 909.607 C 1110.24 954.289 1088.09 992.124 1070.03 1034.19 C 1040.01 1109.55 1028.65 1168.17 969.43 1228.65 C 878.088 1321.95 765.379 1343.53 641.699 1313.14 C 580.782 1296.77 514.677 1260.09 467.668 1216.39 C 303.065 1060.07 191.286 833.916 176.303 607.156 C 155.135 286.812 358.64 60.7453 678.832 46.4373 z"/>
+<path transform="translate(0,0)" fill="rgb(78,85,128)" d="M 844.819 1286.92 C 803.464 1299.68 759.704 1302.63 717.01 1295.54 C 581.435 1273.97 459.675 1174.03 381.952 1064.92 C 299.753 951.201 258.566 824.906 233.058 689.5 C 193.559 479.831 230.816 294.343 412.2 163.047 C 504.017 94.4558 625.855 52.6938 741.484 72.7908 C 926.875 105.013 1067.61 319.733 1037.53 502.961 C 1026.26 571.562 996.876 631.486 957.747 687.831 C 940.794 712.245 918.231 765.922 878.651 757.229 C 879.779 743.693 883.18 729.208 884.549 715.749 C 887.287 688.811 887.479 658.072 884.725 631.033 C 882.251 617.163 876.817 586.439 871.481 574.54 C 874.601 575.945 884.13 586.042 887.115 589.04 C 890.629 589.371 894.148 589.649 897.67 589.875 C 911.779 590.722 922.649 590.357 933.198 580.124 C 960.638 553.505 969.57 501.111 971.323 465.289 C 974.632 397.666 960.476 325.342 924.999 267.184 C 915.548 251.69 908.681 239.324 896.19 225.684 C 877.215 204.901 850.12 188.875 821.79 186.795 C 784.498 184.058 735.435 207.362 734.126 249.467 C 732.858 290.26 758.629 317.782 784.747 345.562 L 780.119 346.583 C 744.129 316.029 711.561 287.582 674.487 257.561 C 667.628 265.637 645.39 347.573 642.199 362.139 C 641.353 366.502 640.754 367.374 638.665 371.093 C 653.119 391.474 650.687 394.759 670.636 414.436 L 673.443 411.448 C 688.037 429.916 705.341 440.65 726.671 449.73 C 733.646 456.733 744.544 455.404 746.824 458.234 C 741.522 462.295 733.091 454.146 725.765 454.383 C 728.966 456.073 731.891 457.089 733.582 460.112 C 731.942 462.269 730.057 462.443 727.286 462.715 C 699.261 465.472 671.143 469.983 652.893 493.898 C 638.782 512.389 640.293 524.191 653.212 542.985 C 654.647 518.924 661.607 507.317 679.26 490.798 C 713.363 458.885 757.731 468.802 799.7 464.381 C 808.965 463.405 817.528 451.04 828.063 456.627 C 819.715 466.298 814.089 472.381 802.008 476.786 L 802.758 478.838 C 812.094 483.179 819.283 490.409 826.904 497.297 C 815.529 503.119 813.076 503.046 800.302 504.356 C 764.906 539.21 791.476 596.276 783.927 610.205 L 783.079 610.891 L 784.231 617.253 C 784.685 615.825 785.093 613.548 785.424 612.015 L 786.268 614.361 L 788.188 621.148 C 790.643 631.2 797.714 663.381 794.147 672.064 L 797.182 675.013 C 800.665 678.806 799.545 681.031 798.581 685.786 C 800.455 689.462 800.654 693.113 800.514 697.229 C 805.839 700.773 812.849 720.825 815.844 727.816 C 810.815 729.306 801.474 731.159 798.932 735.293 C 801.737 742.093 815.579 739.535 822.116 749.522 L 822.137 751.458 C 813.812 754.661 765.87 749.964 751.74 750.075 C 755.491 755.547 766.147 769.473 766.53 775.169 L 765.838 776.859 C 767.679 780.002 767.59 778.773 766.868 781.669 C 768.577 783.021 768.333 782.684 770.633 783.179 C 773.329 781.398 772.596 781.528 774.087 777.885 C 773.764 768.931 772.44 765.829 768.426 757.763 C 790.124 758.217 818.122 756.412 835.903 767.55 C 837.075 787.085 840.3 787.671 851.917 803.818 C 853.732 806.34 855.766 808.735 856.604 811.796 C 887.214 852.707 910.406 864.506 949.279 895.684 C 982.57 922.622 1009.56 967.185 1020.08 1008.33 C 1023.27 1020.8 1022.46 1065.86 1020.47 1078.9 C 1006.61 1169.46 940.676 1254.79 852.113 1284.43 L 844.819 1286.92 z"/>
+<path transform="translate(0,0)" fill="rgb(241,164,153)" d="M 672.076 123.747 C 680.808 117.091 695.141 104.382 705.724 104.413 C 714.098 108.385 706.077 118.984 702.836 124.258 C 709.08 119.243 718.505 110.622 726.224 109.275 L 728.64 110.017 C 732.014 116.852 725.966 130.172 722.981 136.738 C 727.444 132.349 731.87 127.924 736.26 123.463 C 742.428 123.468 744.503 123.379 750.406 124.866 C 745.997 131.609 743.931 136.039 740.729 143.375 C 744.927 138.987 752.988 130.467 759.87 132.43 C 762.031 135.474 761.395 134.285 761.692 138.41 C 757.719 148.834 739.601 157.359 740.499 163.71 C 742.443 164.434 744.936 165.408 746.955 164.074 C 762.237 153.981 763.19 148.832 781.837 147.094 C 785.177 150.724 789.463 155.688 793.205 158.654 C 772.911 177.875 762.425 176.435 746.635 188.625 C 721.466 208.057 695.248 233.143 672.506 255.16 L 674.487 257.561 C 667.628 265.637 645.39 347.573 642.199 362.139 C 641.353 366.502 640.754 367.374 638.665 371.093 C 653.119 391.474 650.687 394.759 670.636 414.436 L 673.443 411.448 C 688.037 429.916 705.341 440.65 726.671 449.73 C 733.646 456.733 744.544 455.404 746.824 458.234 C 741.522 462.295 733.091 454.146 725.765 454.383 C 728.966 456.073 731.891 457.089 733.582 460.112 C 731.942 462.269 730.057 462.443 727.286 462.715 C 699.261 465.472 671.143 469.983 652.893 493.898 C 638.782 512.389 640.293 524.191 653.212 542.985 C 654.647 518.924 661.607 507.317 679.26 490.798 C 713.363 458.885 757.731 468.802 799.7 464.381 C 808.965 463.405 817.528 451.04 828.063 456.627 C 819.715 466.298 814.089 472.381 802.008 476.786 L 802.758 478.838 C 812.094 483.179 819.283 490.409 826.904 497.297 C 815.529 503.119 813.076 503.046 800.302 504.356 C 764.906 539.21 791.476 596.276 783.927 610.205 L 783.079 610.891 L 784.231 617.253 C 784.685 615.825 785.093 613.548 785.424 612.015 L 786.268 614.361 L 788.188 621.148 C 790.643 631.2 797.714 663.381 794.147 672.064 L 797.182 675.013 C 800.665 678.806 799.545 681.031 798.581 685.786 C 800.455 689.462 800.654 693.113 800.514 697.229 C 805.839 700.773 812.849 720.825 815.844 727.816 C 810.815 729.306 801.474 731.159 798.932 735.293 C 801.737 742.093 815.579 739.535 822.116 749.522 L 822.137 751.458 C 813.812 754.661 765.87 749.964 751.74 750.075 C 755.491 755.547 766.147 769.473 766.53 775.169 L 765.838 776.859 C 767.679 780.002 767.59 778.773 766.868 781.669 C 768.577 783.021 768.333 782.684 770.633 783.179 C 773.329 781.398 772.596 781.528 774.087 777.885 C 773.764 768.931 772.44 765.829 768.426 757.763 C 790.124 758.217 818.122 756.412 835.903 767.55 C 837.075 787.085 840.3 787.671 851.917 803.818 C 853.732 806.34 855.766 808.735 856.604 811.796 C 853.164 818.531 849.548 824.271 844.565 830.002 C 835.708 838.042 830.343 842.011 819.02 846.608 L 817.373 848.855 C 815.519 844.964 811.848 843.524 809.282 840.337 C 771.956 793.994 690.396 820.005 645.467 839.815 C 629.95 846.656 608.009 870.803 591.354 881.051 C 576.196 890.378 562.323 914.251 554.389 930.169 L 553.11 928.613 C 538.876 933.941 525.631 934.849 510.553 934.222 C 492.964 933.491 483.875 929.029 471.965 916.102 C 410.195 849.055 345.034 652.274 325.835 559.182 C 318 521.191 312.32 480.672 314.007 441.851 C 315.538 406.62 324.192 375.194 351.154 350.623 C 397.174 308.682 457.741 290.479 519.213 293.286 L 527.261 293.343 C 529.14 290.292 536.593 282.246 539.318 279.204 C 556.608 269.618 613.954 191.558 628.439 170.178 C 628.331 167.085 632.581 155.477 633.804 151.481 C 636.873 141.452 637.681 132.025 640.328 122.153 C 648.402 120.697 665.196 119.506 672.076 123.747 z"/>
+<path transform="translate(0,0)" fill="rgb(241,164,153)" d="M 638.665 371.093 C 653.119 391.474 650.687 394.759 670.636 414.436 L 673.443 411.448 C 688.037 429.916 705.341 440.65 726.671 449.73 C 733.646 456.733 744.544 455.404 746.824 458.234 C 741.522 462.295 733.091 454.146 725.765 454.383 C 728.966 456.073 731.891 457.089 733.582 460.112 C 731.942 462.269 730.057 462.443 727.286 462.715 C 699.261 465.472 671.143 469.983 652.893 493.898 C 638.782 512.389 640.293 524.191 653.212 542.985 C 654.647 518.924 661.607 507.317 679.26 490.798 C 713.363 458.885 757.731 468.802 799.7 464.381 C 808.965 463.405 817.528 451.04 828.063 456.627 C 819.715 466.298 814.089 472.381 802.008 476.786 L 802.758 478.838 C 812.094 483.179 819.283 490.409 826.904 497.297 C 815.529 503.119 813.076 503.046 800.302 504.356 C 764.906 539.21 791.476 596.276 783.927 610.205 L 783.079 610.891 L 784.231 617.253 C 784.685 615.825 785.093 613.548 785.424 612.015 L 786.268 614.361 L 788.188 621.148 C 790.643 631.2 797.714 663.381 794.147 672.064 L 797.182 675.013 C 791.959 675.817 782.006 681.063 776.069 683.454 C 759.101 678.52 734.168 675.922 718.685 668.699 C 707.077 663.283 690.779 645.775 678.892 637.125 C 652.045 617.588 620.491 596.099 590.977 581.057 C 580.505 575.719 555.68 567.738 543.529 563.629 C 546.143 563.006 547.256 563.287 549.979 563.536 L 550.462 562.582 L 548.28 559.594 L 554.08 556.094 L 556.466 559.078 C 595.741 519.191 623.833 425.083 638.665 371.093 z"/>
+<path transform="translate(0,0)" fill="rgb(241,164,153)" d="M 638.665 371.093 C 653.119 391.474 650.687 394.759 670.636 414.436 L 673.443 411.448 C 688.037 429.916 705.341 440.65 726.671 449.73 C 733.646 456.733 744.544 455.404 746.824 458.234 C 741.522 462.295 733.091 454.146 725.765 454.383 C 728.966 456.073 731.891 457.089 733.582 460.112 C 731.942 462.269 730.057 462.443 727.286 462.715 C 699.261 465.472 671.143 469.983 652.893 493.898 C 638.782 512.389 640.293 524.191 653.212 542.985 C 654.647 518.924 661.607 507.317 679.26 490.798 C 713.363 458.885 757.731 468.802 799.7 464.381 C 808.965 463.405 817.528 451.04 828.063 456.627 C 819.715 466.298 814.089 472.381 802.008 476.786 C 764.802 478.165 711.833 513.999 687.431 541.101 C 677.417 552.223 667.154 565.304 658.583 577.724 C 653.677 584.835 645.723 599.42 640.397 604.954 C 640.15 604.94 608.307 585.669 604.356 583.662 C 593.471 578.133 581.492 573.225 569.973 569.2 C 564.589 567.319 558.761 566.056 553.557 563.786 C 553.818 560.87 553.803 561.747 556.466 559.078 C 595.741 519.191 623.833 425.083 638.665 371.093 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 673.443 411.448 C 688.037 429.916 705.341 440.65 726.671 449.73 C 733.646 456.733 744.544 455.404 746.824 458.234 C 741.522 462.295 733.091 454.146 725.765 454.383 C 699.454 441.967 691.61 434.477 670.636 414.436 L 673.443 411.448 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 802.008 476.786 L 802.758 478.838 C 739.764 490.875 696.441 528.57 661.302 580.565 C 655.134 589.727 649.738 599.387 645.173 609.444 C 659.089 618.015 672.659 627.577 685.512 637.699 C 698.052 647.574 710.698 661.006 724.558 668.601 L 783.079 610.891 L 784.231 617.253 C 784.685 615.825 785.093 613.548 785.424 612.015 L 786.268 614.361 L 788.188 621.148 C 790.643 631.2 797.714 663.381 794.147 672.064 L 797.182 675.013 C 791.959 675.817 782.006 681.063 776.069 683.454 C 759.101 678.52 734.168 675.922 718.685 668.699 C 707.077 663.283 690.779 645.775 678.892 637.125 C 652.045 617.588 620.491 596.099 590.977 581.057 C 580.505 575.719 555.68 567.738 543.529 563.629 C 546.143 563.006 547.256 563.287 549.979 563.536 L 550.462 562.582 L 548.28 559.594 L 554.08 556.094 L 556.466 559.078 C 553.803 561.747 553.818 560.87 553.557 563.786 C 558.761 566.056 564.589 567.319 569.973 569.2 C 581.492 573.225 593.471 578.133 604.356 583.662 C 608.307 585.669 640.15 604.94 640.397 604.954 C 645.723 599.42 653.677 584.835 658.583 577.724 C 667.154 565.304 677.417 552.223 687.431 541.101 C 711.833 513.999 764.802 478.165 802.008 476.786 z"/>
+<path transform="translate(0,0)" fill="rgb(239,151,147)" d="M 784.231 617.253 C 784.685 615.825 785.093 613.548 785.424 612.015 L 786.268 614.361 L 788.188 621.148 C 790.643 631.2 797.714 663.381 794.147 672.064 C 791.496 671.748 792.521 672.309 790.772 670.807 C 788.073 658.714 783.567 629.375 784.231 617.253 z"/>
+<path transform="translate(0,0)" fill="rgb(241,164,153)" d="M 777.427 621.552 C 779.428 621.64 778.509 621.322 780.061 622.952 C 779.257 637.211 788.271 656.846 786.011 671.416 C 783.748 686.002 756.779 675.686 747.736 673.738 C 742.288 672.058 734.386 670.665 728.647 669.477 C 734.58 662.418 745.326 653.295 752.151 646.456 C 760.166 638.423 768.865 628.555 777.427 621.552 z"/>
+<path transform="translate(0,0)" fill="url(#Gradient5)" d="M 662.174 724.278 L 665.014 724.361 C 699.731 731.218 698.193 735.095 726.922 754.838 L 726.675 751.054 C 742.027 762.674 748.541 767.921 765.838 776.859 C 767.679 780.002 767.59 778.773 766.868 781.669 C 768.577 783.021 768.333 782.684 770.633 783.179 C 773.329 781.398 772.596 781.528 774.087 777.885 C 773.764 768.931 772.44 765.829 768.426 757.763 C 790.124 758.217 818.122 756.412 835.903 767.55 C 837.075 787.085 840.3 787.671 851.917 803.818 C 853.732 806.34 855.766 808.735 856.604 811.796 C 853.164 818.531 849.548 824.271 844.565 830.002 C 835.708 838.042 830.343 842.011 819.02 846.608 L 817.373 848.855 C 815.519 844.964 811.848 843.524 809.282 840.337 C 771.956 793.994 690.396 820.005 645.467 839.815 C 629.95 846.656 608.009 870.803 591.354 881.051 C 576.196 890.378 562.323 914.251 554.389 930.169 L 553.11 928.613 C 549.65 914.937 563.813 899.917 571.482 889.423 C 577.331 881.42 579.284 870.332 584.152 863.942 C 599.683 843.556 619.75 825.669 639.04 808.943 C 639.565 806.227 639.469 807.172 637.754 804.109 L 641.685 805.626 C 652.373 801.938 637.083 752.748 645.804 739.604 L 643.721 736.06 C 649.618 729.542 654.262 727.882 662.174 724.278 z"/>
+<path transform="translate(0,0)" fill="rgb(241,164,153)" d="M 768.426 757.763 C 790.124 758.217 818.122 756.412 835.903 767.55 C 837.075 787.085 840.3 787.671 851.917 803.818 C 853.732 806.34 855.766 808.735 856.604 811.796 C 853.164 818.531 849.548 824.271 844.565 830.002 C 835.708 838.042 830.343 842.011 819.02 846.608 C 817.718 838.789 818.584 829.214 816.224 821.559 C 814.356 816.01 809.97 811.085 806.125 806.916 C 797.079 797.11 786.688 789.098 775.677 781.657 C 775.677 781.657 774.237 778.24 774.087 777.885 C 773.764 768.931 772.44 765.829 768.426 757.763 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 726.675 751.054 C 742.027 762.674 748.541 767.921 765.838 776.859 C 767.679 780.002 767.59 778.773 766.868 781.669 C 754.861 772.627 741.801 767.48 726.922 754.838 L 726.675 751.054 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 662.174 724.278 L 665.014 724.361 C 660.586 725.604 651.307 736.984 645.804 739.604 L 643.721 736.06 C 649.618 729.542 654.262 727.882 662.174 724.278 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 515.859 687.449 C 517.07 684.249 517.283 682.032 519.61 680.12 L 518.61 680.787 L 520.258 681.035 C 521.037 684.936 522.044 689.505 522.505 693.418 C 519.037 734.299 518.456 777.133 518.106 818.177 C 518.052 824.565 519.078 832.873 514.564 838.089 L 512.305 836.44 C 507.149 822.245 514.746 709.818 515.859 687.449 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 519.213 293.286 L 527.261 293.343 C 524.916 298.584 507.11 321.155 502.07 329.298 C 485.753 355.661 476.447 383.196 466.136 412.23 C 459.647 430.501 457.086 448.655 452.021 467.194 C 450.655 472.193 453.702 480.06 450.39 483.979 L 447.985 484.016 L 446.845 482.835 C 445.324 474.594 448.139 462.127 449.527 453.514 C 456.189 412.176 475.955 370.672 495.202 333.791 C 502.186 320.408 512.771 306.923 520.633 294.546 L 519.213 293.286 z"/>
+<path transform="translate(0,0)" fill="url(#Gradient4)" d="M 515.859 687.449 C 515.983 684.321 515.722 679.85 517.32 677.412 C 524.016 677.962 532.054 682.198 538.842 684.003 C 565.389 690.75 591.172 699.735 617.178 707.923 C 628.056 711.348 648.456 717.332 659.291 719.37 C 690.991 725.33 701.725 729.465 726.675 751.054 L 726.922 754.838 C 698.193 735.095 699.731 731.218 665.014 724.361 L 662.174 724.278 C 654.774 721.391 611.571 709.438 605.552 710.326 L 604.958 712.113 C 603.287 710.306 603.244 710.772 600.449 709.96 C 599.1 706.41 578.172 701.925 573.479 700.266 C 556.632 694.31 539.781 688.311 522.891 682.484 C 522.877 686.255 522.71 689.662 522.505 693.418 C 522.044 689.505 521.037 684.936 520.258 681.035 L 518.61 680.787 L 519.61 680.12 C 517.283 682.032 517.07 684.249 515.859 687.449 z"/>
+<path transform="translate(0,0)" fill="url(#Gradient3)" d="M 635.22 368.651 L 637.697 369.302 L 638.665 371.093 C 623.833 425.083 595.741 519.191 556.466 559.078 L 554.08 556.094 C 584.323 533.835 599.999 467.195 613.613 434.048 C 622.017 413.589 628.892 389.881 635.22 368.651 z"/>
+<path transform="translate(0,0)" fill="rgb(108,115,151)" d="M 640.328 122.153 C 648.402 120.697 665.196 119.506 672.076 123.747 C 657.879 137.282 640.409 154.533 628.439 170.178 C 628.331 167.085 632.581 155.477 633.804 151.481 C 636.873 141.452 637.681 132.025 640.328 122.153 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 442.612 583.085 C 416.877 616.51 404.452 658.703 395.675 699.489 C 393.134 711.296 392.843 726.082 389.872 737.976 L 388.585 738.609 C 388.361 738.229 387.961 737.635 387.99 737.196 C 391.465 684.788 405.673 620.489 441.476 580.662 L 442.612 583.085 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 635.22 368.651 C 641.268 348.737 659.951 266.631 672.506 255.16 L 674.487 257.561 C 667.628 265.637 645.39 347.573 642.199 362.139 C 641.353 366.502 640.754 367.374 638.665 371.093 L 637.697 369.302 L 635.22 368.651 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 545.334 748.301 L 551.883 748.817 C 548.426 750.353 545.156 751.353 543.908 754.961 C 550.582 762.822 559.513 747.925 569.033 749.248 L 570.036 750.65 C 568.134 756.949 542.464 777.671 539.813 787.457 C 539.028 790.352 542.941 792.138 545.551 796.854 L 544.888 798.434 C 541.04 799.351 538.434 798.442 534.532 797.629 C 528.443 789.497 551.149 766.449 557.273 761.013 L 539.054 764.008 C 538.598 752.769 533.676 754.582 545.334 748.301 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 458.6 563.866 C 464.127 564.235 487.745 554.557 503.019 554.006 C 515.991 553.538 543.615 560.428 548.28 559.594 L 550.462 562.582 L 549.979 563.536 C 547.256 563.287 546.143 563.006 543.529 563.629 C 537.115 563.637 526.42 560.845 519.642 559.783 C 498.16 556.415 482.253 561.542 462.438 567.977 C 459.172 568.513 457.809 568.541 454.894 569.985 L 455.157 566.904 L 458.6 563.866 z"/>
+<path transform="translate(0,0)" fill="url(#Gradient2)" d="M 389.309 524.217 C 405.963 534.451 423.133 543.351 440.054 553.05 C 442.975 554.724 456.599 562.2 458.6 563.866 L 455.157 566.904 C 442.831 558.817 419.413 543.86 405.055 543.873 C 408.533 542.203 408.223 543.016 409.783 540.251 C 408.191 538.013 408.503 538.71 404.979 537.866 C 400.746 534.119 393.284 529.847 388.287 526.761 L 389.309 524.217 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 643.721 736.06 L 645.804 739.604 C 637.083 752.748 652.373 801.938 641.685 805.626 L 637.754 804.109 L 637.293 803.345 C 634.63 800.511 633.812 798.299 632.183 794.842 L 633.28 792.079 C 634.938 794.585 637.71 799.034 639.459 801.239 C 644.766 793.825 636.463 753.625 639.159 742.891 C 639.642 740.968 642.411 737.66 643.721 736.06 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 340.771 528.768 C 363.046 530.537 381.113 536.543 404.979 537.866 C 408.503 538.71 408.191 538.013 409.783 540.251 C 408.223 543.016 408.533 542.203 405.055 543.873 C 385.129 542.178 358.913 537.11 340.771 528.768 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 613.473 778.911 C 616.599 778.769 621.616 779.007 624.895 779.054 C 627.801 784.002 629.902 787.465 633.28 792.079 L 632.183 794.842 C 626.744 789.876 624.074 783.81 617.037 783.337 C 609.448 786.064 607.216 797.597 600.643 803.921 C 597.377 804.584 598.954 804.663 595.74 803.605 L 595.211 802.238 C 596.468 795.134 608.111 783.74 613.473 778.911 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 600.449 709.96 C 603.244 710.772 603.287 710.306 604.958 712.113 C 598.633 728.767 567.651 737.541 551.883 748.817 L 545.334 748.301 C 562.448 736.555 578.983 731.743 594.666 719.638 C 597.15 717.72 599.189 713 600.449 709.96 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 388.287 526.761 C 378.58 520.67 369.514 513.473 360.411 506.51 C 354.397 501.909 344.409 497.566 342.545 489.881 C 344.252 489.731 384.338 520.651 389.309 524.217 L 388.287 526.761 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 800.514 697.229 C 796.179 697.195 791.475 697.98 790.725 692.953 C 792.412 689.357 795.189 688.058 798.581 685.786 C 800.455 689.462 800.654 693.113 800.514 697.229 z"/>
+<path transform="translate(0,0)" fill="rgb(201,83,71)" d="M 454.894 569.985 C 457.809 568.541 459.172 568.513 462.438 567.977 C 453.89 572.156 449.392 576.378 442.612 583.085 L 441.476 580.662 C 444.86 577.128 450.292 571.156 454.894 569.985 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 576.368 813.247 C 576.082 820.394 573.063 825.216 573.674 830.123 L 574.85 830.937 C 583.303 825.57 588.757 808.989 595.254 807.597 L 596.464 809.283 C 594.297 815.722 582.505 831.99 576.153 835.516 C 573.245 837.13 570.304 835.58 568.275 833 C 565.43 823.236 573.154 819.901 572.898 814.198 L 576.368 813.247 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 554.672 792.724 L 554.003 791.266 C 551.421 791.553 549.513 791.884 546.959 792.374 L 546.025 791.108 C 550.38 785.885 561.947 781.936 569.797 775.081 L 572.565 774.734 C 573.036 778.895 567.41 785.358 564.726 788.548 C 561.474 792.413 560.371 795.638 558.519 800.216 C 556.457 797.364 555.98 795.887 554.672 792.724 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 551.187 821.905 C 564.711 817.387 569.625 808.145 579.397 798.821 L 580.491 799.08 C 580.617 804.354 578.289 808.047 576.368 813.247 L 572.898 814.198 C 562.983 816.26 562.756 825.463 551.289 823.737 L 551.187 821.905 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 550.276 799.108 C 552.208 802.337 552.489 803.261 553.616 806.875 C 551.559 811.772 548.838 816.716 551.187 821.905 L 551.289 823.737 C 549.911 822.784 548.095 821.275 546.731 820.205 C 543.449 814.168 548.223 806.491 550.276 799.108 z"/>
+<path transform="translate(0,0)" fill="rgb(239,151,147)" d="M 550.276 799.108 C 551.082 797.256 553.387 794.433 554.672 792.724 C 555.98 795.887 556.457 797.364 558.519 800.216 C 557.527 803.813 556.905 804.166 553.616 806.875 C 552.489 803.261 552.208 802.337 550.276 799.108 z"/>
+<path transform="translate(0,0)" fill="rgb(241,164,153)" d="M 856.604 811.796 C 887.214 852.707 910.406 864.506 949.279 895.684 C 982.57 922.622 1009.56 967.185 1020.08 1008.33 C 1023.27 1020.8 1022.46 1065.86 1020.47 1078.9 C 1006.61 1169.46 940.676 1254.79 852.113 1284.43 L 844.819 1286.92 C 842.999 1281.08 838.751 1276.33 834.958 1271.58 C 824.148 1270.09 809.64 1267.85 798.815 1268.66 C 776.875 1270.32 744.954 1275.84 723.18 1272.67 C 694.264 1275.47 653.728 1259.75 629.262 1245.11 C 584.247 1211.65 562.086 1174.49 552.406 1119.53 C 550.694 1109.81 550.12 1101.06 548.682 1091.42 L 538.055 1098.66 C 519.108 1098.98 493.094 1097.58 491.735 1073.34 C 489.987 1042.18 518.457 1024.18 545.897 1021.59 C 541.389 987.552 542.867 962.25 554.389 930.169 C 562.323 914.251 576.196 890.378 591.354 881.051 C 608.009 870.803 629.95 846.656 645.467 839.815 C 690.396 820.005 771.956 793.994 809.282 840.337 C 811.848 843.524 815.519 844.964 817.373 848.855 L 819.02 846.608 C 830.343 842.011 835.708 838.042 844.565 830.002 C 849.548 824.271 853.164 818.531 856.604 811.796 z"/>
+<path transform="translate(0,0)" fill="rgb(78,85,128)" d="M 856.604 811.796 C 887.214 852.707 910.406 864.506 949.279 895.684 C 982.57 922.622 1009.56 967.185 1020.08 1008.33 C 1023.27 1020.8 1022.46 1065.86 1020.47 1078.9 C 1006.61 1169.46 940.676 1254.79 852.113 1284.43 C 850.414 1282.03 848.959 1278.25 847.23 1275.6 C 840.239 1264.84 833.784 1260.83 822.641 1255.62 C 828.703 1251.78 838.514 1246.59 844.923 1243.64 C 853.783 1240.08 870.754 1224.58 877.889 1218.09 C 876.824 1224.46 871.108 1225.47 869.684 1230.25 C 875.16 1229.12 877.3 1224.83 884.087 1223.38 C 897.814 1214.22 922.962 1186.13 931.673 1172.11 C 952.24 1130.24 960.112 1094.92 952.456 1048.44 C 946.274 1010.91 924.183 981.911 897.818 956.216 C 888.113 946.758 882.144 937.613 869.983 929.255 C 856.72 919.117 852.497 891.702 838.193 880.399 C 831.135 871.006 826.889 860.592 817.373 848.855 L 819.02 846.608 C 830.343 842.011 835.708 838.042 844.565 830.002 C 849.548 824.271 853.164 818.531 856.604 811.796 z"/>
+<path transform="translate(0,0)" fill="rgb(108,115,151)" d="M 819.02 846.608 C 830.343 842.011 835.708 838.042 844.565 830.002 L 845.279 831.055 C 850.982 839.367 858.375 846.078 864.389 854.02 C 887.215 884.162 918.053 910.163 939.112 941.647 C 957.637 970.746 973.815 1000.51 979.698 1034.9 C 983.155 1055.11 983.963 1072.84 981.739 1093.33 C 979.907 1110.2 948.913 1173.99 931.673 1172.11 C 952.24 1130.24 960.112 1094.92 952.456 1048.44 C 946.274 1010.91 924.183 981.911 897.818 956.216 C 888.113 946.758 882.144 937.613 869.983 929.255 C 856.72 919.117 852.497 891.702 838.193 880.399 C 831.135 871.006 826.889 860.592 817.373 848.855 L 819.02 846.608 z"/>
+<path transform="translate(0,0)" fill="rgb(239,151,147)" d="M 838.193 880.399 C 856.366 874.309 906.377 892.779 893.702 917.551 C 892.765 919.368 891.784 921.161 890.759 922.929 C 882.501 927.113 879.113 927.84 869.983 929.255 C 856.72 919.117 852.497 891.702 838.193 880.399 z"/>
+<path transform="translate(0,0)" fill="rgb(235,129,126)" d="M 877.889 1218.09 C 876.824 1224.46 871.108 1225.47 869.684 1230.25 C 875.16 1229.12 877.3 1224.83 884.087 1223.38 C 877.351 1229.56 855.246 1246.13 846.163 1246.61 C 844.84 1244.94 845.296 1245.87 844.923 1243.64 C 853.783 1240.08 870.754 1224.58 877.889 1218.09 z"/>
+<path transform="translate(0,0)" fill="rgb(94,48,47)" d="M 792.462 1080.84 C 829.967 1093.64 834.999 1122.84 810.761 1154.01 C 805.944 1160.2 795.955 1173.84 797.28 1181.9 L 798.883 1182.76 C 802.539 1180.03 807.731 1172.2 811.144 1168.19 C 826.753 1149.86 842.868 1131.35 866.228 1122.86 C 872.47 1120.6 885.544 1116.23 891.67 1119.05 L 891.653 1120.37 C 879.796 1122.43 868.581 1132.31 860.538 1140.91 C 854.237 1147.85 848.072 1155.59 844.838 1164.53 C 838.034 1181.26 837.194 1185.58 836.898 1203.75 C 865.431 1176.17 890.54 1164.15 908.547 1124.25 C 907.161 1152.82 905.902 1175.87 890.626 1201.09 C 887.704 1205.91 879.529 1215.12 877.889 1218.09 C 870.754 1224.58 853.783 1240.08 844.923 1243.64 C 838.514 1246.59 828.703 1251.78 822.641 1255.62 C 833.784 1260.83 840.239 1264.84 847.23 1275.6 C 848.959 1278.25 850.414 1282.03 852.113 1284.43 L 844.819 1286.92 C 842.999 1281.08 838.751 1276.33 834.958 1271.58 C 824.148 1270.09 809.64 1267.85 798.815 1268.66 C 776.875 1270.32 744.954 1275.84 723.18 1272.67 C 753.968 1238.2 763.898 1192.97 737.371 1152.06 C 733.799 1146.55 728.511 1141.53 724.534 1135.89 L 725.048 1133.85 C 727.925 1132.32 730.573 1133.24 733.547 1133.93 C 771.895 1142.76 767.411 1182.32 763.27 1212.47 C 762.289 1219.62 761.387 1224.9 759.515 1231.64 C 771.123 1218.73 785.905 1189.24 792.146 1172.67 C 807.009 1133.2 808.851 1118.57 792.462 1080.84 z"/>
+<path transform="translate(0,0)" fill="rgb(239,151,147)" d="M 844.838 1164.53 C 848.072 1155.59 854.237 1147.85 860.538 1140.91 C 858.733 1151.03 856.026 1161.64 844.838 1164.53 z"/>
+<path transform="translate(0,0)" fill="rgb(94,48,47)" d="M 698.007 1034.8 C 700.599 1034.18 703.428 1035.38 705.355 1037.09 C 710.541 1053.32 670.052 1061.19 657.995 1059.92 C 652.765 1058.33 648.992 1055.91 648.766 1049.94 C 654.861 1043.83 666.178 1048.56 676.487 1045.09 C 685.996 1041.89 689.309 1039.68 698.007 1034.8 z"/>
+<path transform="translate(0,0)" fill="rgb(94,48,47)" d="M 847.27 938.337 L 851.066 939.614 C 851.577 940.195 852.48 941.182 852.655 941.962 C 857.331 962.8 828.522 977.744 813.919 983.6 C 811.262 981.004 808.205 977.323 805.69 974.455 C 815.892 968.943 829.897 962.115 836.817 952.86 C 840.762 947.584 841.444 942.854 847.27 938.337 z"/>
+<path transform="translate(0,0)" fill="url(#Gradient1)" d="M 663.99 983.182 C 671.995 982.641 678.77 982.955 685.991 986.961 L 686.193 988.062 C 670.985 996.683 661.351 975.64 638.194 1007.22 C 635.683 1011.51 633.022 1017.32 628.963 1019.7 L 627.63 1018.89 C 627.012 1002.52 648.787 986.253 663.99 983.182 z"/>
+<path transform="translate(0,0)" fill="rgb(27,18,14)" d="M 811.439 907.246 C 816.966 907.04 828.582 906.391 833.423 908.006 C 834.418 911.255 834.393 909.691 833.712 912.861 C 812.294 917.262 806.972 906.137 790.332 928.488 C 787.84 932.477 785.397 937.717 781.371 939.424 L 780.242 938.462 C 780.742 924.171 798.314 910.629 811.439 907.246 z"/>
+<path transform="translate(0,0)" fill="rgb(27,18,14)" d="M 701.821 852.013 C 705.473 851.687 707.86 850.998 710.909 852.801 C 713.007 860.074 697.023 865.517 691.78 867.077 C 687.851 868.215 683.702 870.325 680.851 866.745 C 682.595 859.611 695.563 854.604 701.821 852.013 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 719.937 899.584 C 728.394 902.634 737.698 902.081 747.204 903.374 L 751.595 913.865 C 749.212 920.651 747.068 927.519 745.17 934.456 C 748.067 942.319 750.983 943.272 753.841 948.978 L 750.798 948.603 C 733.651 937.212 751.382 921.32 745.445 908.652 C 742.43 902.218 729.33 906.982 722.196 905.303 C 719.477 902.907 720.259 904.15 719.937 899.584 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 543.167 1063.04 C 547.049 1063.99 548.129 1064.11 551.39 1066.57 C 553.394 1070.39 553.042 1068.64 552.335 1073.34 C 550.645 1071.96 543.866 1064.97 543.167 1063.04 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 548.828 1076.03 L 549.482 1077.75 C 548.353 1081.69 546.116 1083.35 543.189 1086.29 L 541.965 1084.5 C 543.055 1081.3 546.331 1078.57 548.828 1076.03 z"/>
+<path transform="translate(0,0)" fill="rgb(108,115,151)" d="M 540.667 144.045 C 539.601 162.771 538.554 175.617 535.849 195.697 C 533.118 215.972 511.865 253.059 523.852 269.532 C 525.908 272.358 535.807 277.384 539.318 279.204 C 536.593 282.246 529.14 290.292 527.261 293.343 L 519.213 293.286 C 457.741 290.479 397.174 308.682 351.154 350.623 C 324.192 375.194 315.538 406.62 314.007 441.851 C 312.32 480.672 318 521.191 325.835 559.182 C 345.034 652.274 410.195 849.055 471.965 916.102 C 483.875 929.029 492.964 933.491 510.553 934.222 C 525.631 934.849 538.876 933.941 553.11 928.613 L 554.389 930.169 C 542.867 962.25 541.389 987.552 545.897 1021.59 C 518.457 1024.18 489.987 1042.18 491.735 1073.34 C 493.094 1097.58 519.108 1098.98 538.055 1098.66 L 548.682 1091.42 C 550.12 1101.06 550.694 1109.81 552.406 1119.53 C 562.086 1174.49 584.247 1211.65 629.262 1245.11 C 606.985 1253.16 535.464 1183.64 520.06 1168.13 C 425.676 1073.11 371.449 950.651 329.529 825.102 C 307.125 762.234 291.521 698.922 280.174 633.376 C 256.546 496.889 274.116 333.532 383.316 236.373 C 393.047 227.715 402.494 216.935 412.831 208.623 C 443.447 184.006 481.165 165.175 518.351 152.757 C 525.888 150.289 534.835 145.483 540.667 144.045 z"/>
+<path transform="translate(0,0)" fill="rgb(108,115,151)" d="M 750.406 124.866 C 752.017 125.623 752.2 125.585 753.785 125.584 C 781.636 125.561 814.525 136.799 839.278 150.828 C 913.818 193.074 968.788 276.436 988.077 359.013 C 991.327 372.926 995.092 385.923 997.981 399.836 C 1002.57 447.094 1009.98 498.142 993.158 543.815 C 991.189 549.163 989.578 556.843 986.792 561.702 C 977.426 578.038 964.069 589.861 948.237 599.735 C 927.572 612.624 907.504 622.564 884.725 631.033 C 882.251 617.163 876.817 586.439 871.481 574.54 C 874.601 575.945 884.13 586.042 887.115 589.04 C 890.629 589.371 894.148 589.649 897.67 589.875 C 911.779 590.722 922.649 590.357 933.198 580.124 C 960.638 553.505 969.57 501.111 971.323 465.289 C 974.632 397.666 960.476 325.342 924.999 267.184 C 915.548 251.69 908.681 239.324 896.19 225.684 C 877.215 204.901 850.12 188.875 821.79 186.795 C 784.498 184.058 735.435 207.362 734.126 249.467 C 732.858 290.26 758.629 317.782 784.747 345.562 L 780.119 346.583 C 744.129 316.029 711.561 287.582 674.487 257.561 L 672.506 255.16 C 695.248 233.143 721.466 208.057 746.635 188.625 C 762.425 176.435 772.911 177.875 793.205 158.654 C 789.463 155.688 785.177 150.724 781.837 147.094 C 763.19 148.832 762.237 153.981 746.955 164.074 C 744.936 165.408 742.443 164.434 740.499 163.71 C 739.601 157.359 757.719 148.834 761.692 138.41 C 761.395 134.285 762.031 135.474 759.87 132.43 C 752.988 130.467 744.927 138.987 740.729 143.375 C 743.931 136.039 745.997 131.609 750.406 124.866 z"/>
+<path transform="translate(0,0)" fill="rgb(239,151,147)" d="M 565.597 108.737 C 567.413 104.658 568.515 101.183 572.01 98.4401 C 579.077 96.5194 576.83 103.637 582.213 106.541 C 585.483 104.576 585.463 98.583 589.67 93.6967 L 591.409 94.0261 C 594.997 99.6087 595.617 104.401 596.378 110.822 C 600.712 106.311 605.28 99.3271 611.607 103.259 C 614.242 106.799 614.514 110.491 615.301 114.852 C 630.429 96.532 649.69 90.6056 640.328 122.153 C 637.681 132.025 636.873 141.452 633.804 151.481 C 632.581 155.477 628.331 167.085 628.439 170.178 C 613.954 191.558 556.608 269.618 539.318 279.204 C 535.807 277.384 525.908 272.358 523.852 269.532 C 511.865 253.059 533.118 215.972 535.849 195.697 C 538.554 175.617 539.601 162.771 540.667 144.045 C 543.138 127.47 550.081 114.274 552.39 96.9358 C 558.174 100.91 560.777 103.778 565.597 108.737 z"/>
+<path transform="translate(0,0)" fill="rgb(239,151,147)" d="M 1058.26 624.233 C 1084.75 623.171 1081.59 630.764 1091.46 652.35 C 1118.58 711.655 1092.59 780.13 1085.86 841.548 C 1081.95 870.345 1095.14 952.997 1044.79 945.339 C 1024.62 942.272 1009.32 917.24 996.978 901.647 C 986.806 890.17 977.58 881.152 965.141 871.999 C 941.45 854.566 919.313 848.678 906.145 820.14 C 911.244 775.412 944.306 793.694 964.104 770.011 C 982.491 748.016 990.432 691.246 1010.1 666.585 C 1021.38 652.43 1040.43 627.334 1058.26 624.233 z"/>
+<path transform="translate(0,0)" fill="rgb(108,115,151)" d="M 828.063 456.627 C 841.7 439.436 854.492 427.223 851.709 403.53 C 844.656 343.483 772.906 328.356 759.596 272.88 C 753.937 249.293 779.377 224.379 801.958 223.873 C 825.358 222.026 850.092 220.481 869.888 236.99 C 911.294 276.104 933.509 359.645 940.186 413.952 C 944.89 452.207 939.788 527.014 918.861 558.29 C 912.992 560.991 903.227 564.831 897.04 561.709 C 880.778 553.503 873.228 530.284 858.877 517.834 C 847.127 507.64 839.785 504.202 826.904 497.297 C 819.283 490.409 812.094 483.179 802.758 478.838 L 802.008 476.786 C 814.089 472.381 819.715 466.298 828.063 456.627 z"/>
+<path transform="translate(0,0)" fill="rgb(241,164,153)" d="M 674.487 257.561 C 711.561 287.582 744.129 316.029 780.119 346.583 L 784.747 345.562 C 795.67 357.056 829.735 388.957 831.285 402.405 L 830.457 403.626 C 832.474 409.993 830.814 415.599 827.423 421.326 C 818.776 435.934 806.387 445.15 790.593 449.548 C 754.96 459.47 759.099 460.47 726.671 449.73 C 705.341 440.65 688.037 429.916 673.443 411.448 L 670.636 414.436 C 650.687 394.759 653.119 391.474 638.665 371.093 C 640.754 367.374 641.353 366.502 642.199 362.139 C 645.39 347.573 667.628 265.637 674.487 257.561 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 638.665 371.093 C 640.754 367.374 641.353 366.502 642.199 362.139 C 645.354 375.099 664.799 400.705 673.443 411.448 L 670.636 414.436 C 650.687 394.759 653.119 391.474 638.665 371.093 z"/>
+<path transform="translate(0,0)" fill="rgb(69,57,81)" d="M 780.119 346.583 L 784.747 345.562 C 795.67 357.056 829.735 388.957 831.285 402.405 L 830.457 403.626 C 821.616 387.074 794.19 360.464 780.119 346.583 z"/>
+<path transform="translate(0,0)" fill="rgb(241,164,153)" d="M 831.841 530.753 C 845.76 535.294 864.471 545.712 867.705 562.032 C 868.899 568.053 864.996 569.246 871.481 574.54 C 876.817 586.439 882.251 617.163 884.725 631.033 C 887.479 658.072 887.287 688.811 884.549 715.749 C 883.18 729.208 879.779 743.693 878.651 757.229 C 875.236 757.316 860.959 749.616 856.822 747.532 C 847.474 733.46 849.924 733.927 846.068 717.444 C 845.519 715.101 840.913 714.924 837.844 714.004 C 835.611 707.962 844.009 708.891 844.118 699.989 C 839.685 692.558 838.331 697.244 831.952 694.621 C 824.758 661.356 812.186 631.413 811.015 596.7 C 810.402 578.521 819.926 576.021 818.723 562.609 L 817.583 561.817 C 814.339 563.759 809.637 571.307 807.216 574.775 L 806.33 573.647 C 806.621 553.136 814.661 540.889 831.841 530.753 z"/>
+<path transform="translate(0,0)" fill="rgb(255,255,255)" d="M 659.994 1464.44 C 644.733 1459.76 633.339 1446.98 630.425 1431.28 C 627.511 1415.59 633.559 1399.57 646.121 1389.72 C 658.683 1379.87 675.678 1377.82 690.226 1384.39 C 710.844 1393.7 720.675 1417.44 712.681 1438.6 C 704.688 1459.77 681.623 1471.08 659.994 1464.44 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 659.994 1464.44 C 644.733 1459.76 633.339 1446.98 630.425 1431.28 C 627.511 1415.59 633.559 1399.57 646.121 1389.72 C 658.683 1379.87 675.678 1377.82 690.226 1384.39 C 688.519 1384.75 686.89 1384.76 685.821 1385.75 C 688.085 1387.92 689.449 1389.41 692.154 1391.06 L 691.644 1392.71 C 679.528 1384.98 663.986 1385.16 652.05 1393.16 C 640.115 1401.17 634.05 1415.48 636.6 1429.62 C 639.151 1443.76 649.833 1455.05 663.813 1458.38 C 662.508 1461.56 662.463 1462.24 659.994 1464.44 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 691.644 1392.71 L 692.154 1391.06 C 689.449 1389.41 688.085 1387.92 685.821 1385.75 C 686.89 1384.76 688.519 1384.75 690.226 1384.39 C 710.844 1393.7 720.675 1417.44 712.681 1438.6 C 704.688 1459.77 681.623 1471.08 659.994 1464.44 C 662.463 1462.24 662.508 1461.56 663.813 1458.38 C 680.986 1462.47 698.602 1453.57 705.49 1437.31 C 712.379 1421.06 706.526 1402.21 691.644 1392.71 z"/>
+<path transform="translate(0,0)" fill="rgb(255,255,255)" d="M 448.753 1381.95 C 472.852 1376.75 491.986 1396.85 482.782 1419.58 C 481.073 1424.79 477.736 1431.77 474.423 1436.09 C 473.391 1436.31 471.834 1437.24 470.82 1437.76 C 468.757 1435.52 467.88 1435.07 464.995 1434.11 L 464.417 1437.24 C 459.59 1437.68 453.712 1437.57 449.073 1436.1 C 441.786 1433.81 435.739 1428.67 432.321 1421.84 C 424.308 1405.45 433.272 1389.4 448.753 1381.95 z"/>
+<path transform="translate(0,0)" fill="rgb(201,83,71)" d="M 464.417 1437.24 C 459.59 1437.68 453.712 1437.57 449.073 1436.1 C 441.786 1433.81 435.739 1428.67 432.321 1421.84 C 424.308 1405.45 433.272 1389.4 448.753 1381.95 C 451.328 1382.05 455.229 1382.04 457.62 1382.61 C 452.159 1384.51 449.391 1384.52 446.285 1388.68 L 442.94 1392.76 C 430.866 1407.41 435.154 1423.01 451.389 1432.05 C 456.648 1431.69 460.447 1431.44 465.622 1430.51 L 464.995 1434.11 L 464.417 1437.24 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 448.753 1381.95 C 472.852 1376.75 491.986 1396.85 482.782 1419.58 C 481.979 1412.27 483.058 1418.72 478.757 1413.37 C 480.738 1393.75 464.948 1382.54 446.285 1388.68 C 449.391 1384.52 452.159 1384.51 457.62 1382.61 C 455.229 1382.04 451.328 1382.05 448.753 1381.95 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 478.757 1413.37 C 483.058 1418.72 481.979 1412.27 482.782 1419.58 C 481.073 1424.79 477.736 1431.77 474.423 1436.09 C 473.391 1436.31 471.834 1437.24 470.82 1437.76 C 468.757 1435.52 467.88 1435.07 464.995 1434.11 L 465.622 1430.51 C 472.553 1428.13 475.318 1419.97 478.757 1413.37 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 870.999 1424.89 C 866.62 1429.79 872.407 1456.63 868.669 1464.65 L 866.206 1465.5 C 862.534 1464.4 863.653 1465.28 861.46 1462.48 C 861.438 1449.85 859.265 1386.26 864.817 1380.67 C 867.371 1380.79 866.445 1380.58 868.764 1382.78 C 870.02 1385.83 869.801 1413.43 869.924 1419.49 C 879.202 1418.99 900.414 1419.04 909.419 1419.89 L 912.775 1419.9 C 912.628 1421.75 912.635 1423.44 912.102 1425.19 L 870.999 1424.89 z"/>
+<path transform="translate(0,0)" fill="rgb(201,83,71)" d="M 909.419 1419.89 L 912.775 1419.9 C 912.628 1421.75 912.635 1423.44 912.102 1425.19 L 870.999 1424.89 C 870.008 1422.92 870.284 1423.77 870.452 1421.34 C 875.56 1418.82 899.879 1420.72 908.32 1419.99 L 909.419 1419.89 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 601.644 1381.83 C 605.753 1381.35 610.023 1380.39 613.812 1381.62 C 615.729 1384.29 615.041 1383.87 614.824 1388.08 C 614.988 1400.12 615.997 1457.12 613.34 1464.78 L 611.646 1465.71 C 609.919 1464.93 607.325 1463.35 607.271 1461.63 C 606.866 1448.89 606.302 1419.03 607.207 1407.58 C 607.275 1403.95 607.805 1398.6 605.545 1395.94 C 602.882 1396.65 603.507 1396.81 601.378 1399.61 C 599.763 1396.86 598.7 1394.54 597.368 1391.68 L 601.644 1381.83 z"/>
+<path transform="translate(0,0)" fill="rgb(235,129,126)" d="M 601.644 1381.83 C 605.753 1381.35 610.023 1380.39 613.812 1381.62 C 615.729 1384.29 615.041 1383.87 614.824 1388.08 L 613.533 1387.26 L 613.426 1383.96 L 612.003 1383.02 C 607.745 1386.61 608.869 1402.12 607.207 1407.58 C 607.275 1403.95 607.805 1398.6 605.545 1395.94 C 602.882 1396.65 603.507 1396.81 601.378 1399.61 C 599.763 1396.86 598.7 1394.54 597.368 1391.68 L 601.644 1381.83 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 532.924 1381.9 C 537.206 1380.94 535.918 1380.61 539.565 1381.89 C 546.093 1390.13 567.845 1442.41 570.962 1453.23 C 571.623 1457.87 571.929 1458.38 576.071 1461.16 C 574.293 1464.54 574.999 1464.52 572.237 1465.97 C 562.72 1462.38 546.208 1406.65 537.643 1392.64 L 536.326 1393.11 L 534.975 1397.6 C 534.758 1391.34 534.925 1387.79 532.924 1381.9 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 784.28 1447.79 L 786.319 1449.07 C 790.942 1442.43 785.648 1390.35 789.696 1381.75 C 792.687 1381.61 791.6 1381.51 794.511 1383.17 C 795.903 1390.05 796.56 1461.19 794.478 1466.03 C 788.699 1467.29 781.732 1455.65 779.455 1451.05 C 781.15 1451.71 781.361 1452 783.124 1451.83 L 784.28 1447.79 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 912.775 1419.9 C 912.906 1411.33 912.095 1389.21 914.617 1382.48 C 917.665 1380.92 916.08 1381.22 919.558 1381.68 C 921.855 1384.88 921.246 1452.28 920.806 1462.6 C 918.791 1465.28 919.949 1464.51 916.403 1465.26 C 908.651 1460.28 915.869 1431.88 912.102 1425.19 C 912.635 1423.44 912.628 1421.75 912.775 1419.9 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 732.177 1382.84 L 733.692 1380.67 C 735.785 1380.38 736.576 1380.04 738.469 1381.87 C 747.084 1390.2 780.903 1439.43 784.28 1447.79 L 783.124 1451.83 C 781.361 1452 781.15 1451.71 779.455 1451.05 C 772.977 1443.79 742.034 1392.53 736.676 1391.62 L 735.674 1393.59 C 731.763 1388.89 735.293 1389.6 732.177 1382.84 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 824.207 1388.16 C 827.815 1386.48 829.544 1386.83 833.112 1388.21 C 832.733 1398.64 833.797 1462.17 830.606 1465.62 C 826.996 1465.36 827.901 1465.98 825.895 1463.91 C 824.293 1450.42 826.711 1394.28 824.207 1388.16 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 597.368 1391.68 C 598.7 1394.54 599.763 1396.86 601.378 1399.61 C 595.92 1413.41 582.443 1449.71 576.071 1461.16 C 571.929 1458.38 571.623 1457.87 570.962 1453.23 C 575.06 1447.83 593.707 1400.75 597.368 1391.68 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 735.674 1393.59 C 738.366 1399.7 738.623 1463.11 733.91 1466 C 733.11 1465.36 731.601 1463.57 731.625 1462.58 C 731.981 1447.76 727.365 1392.87 732.177 1382.84 C 735.293 1389.6 731.763 1388.89 735.674 1393.59 z"/>
+<path transform="translate(0,0)" fill="rgb(201,83,71)" d="M 534.975 1397.6 C 536.016 1407.26 537.187 1459.06 533.96 1465.66 L 532.135 1466.19 L 530.335 1464.33 C 529.327 1456.12 529.226 1388.76 530.58 1383 L 532.924 1381.9 C 534.925 1387.79 534.758 1391.34 534.975 1397.6 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 824.207 1388.16 C 819.34 1388.88 805.689 1390.53 805.527 1383.86 L 807.192 1382.44 C 816.044 1381 842.788 1381.85 852.143 1383.55 L 853.562 1386.34 C 844.939 1389.8 842.444 1389.17 833.112 1388.21 C 829.544 1386.83 827.815 1386.48 824.207 1388.16 z"/>
+<path transform="translate(0,0)" fill="rgb(209,114,105)" d="M 464.995 1434.11 C 467.88 1435.07 468.757 1435.52 470.82 1437.76 C 471.834 1437.24 473.391 1436.31 474.423 1436.09 C 469.675 1447.34 456.818 1462.91 445.743 1469.13 C 449.766 1459.8 463.666 1440.08 464.417 1437.24 L 464.995 1434.11 z"/>
 </svg>
 ```
+

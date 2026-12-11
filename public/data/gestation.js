@@ -66,6 +66,9 @@ function getDayData(dayIndex) {
     const dayOfWeek = clampedDay % 7;
     const profile = getWeekProfile(week);
     const entry = getUniqueDayEntry(clampedDay);
+    const ficha = (typeof window !== 'undefined' && Array.isArray(window.FICHAS_280))
+        ? window.FICHAS_280[clampedDay - 1]
+        : null;
 
     const t = dayOfWeek / 6;
     const lengthCm = +(profile.lenStart + (profile.lenEnd - profile.lenStart) * t).toFixed(2);
@@ -80,14 +83,19 @@ function getDayData(dayIndex) {
     const weekLabel = `Semana ${week} · ${dayOfWeek} ${dayOfWeek === 1 ? 'día' : 'días'}`;
     const shortLabel = `Sem ${week}+${dayOfWeek}`;
 
+    const paragraphs = ficha && ficha.texto
+        ? ficha.texto.split('\n\n')
+        : [entry ? entry.desc : ''];
+
     return {
         dayIndex: clampedDay,
         week,
+        semanaClinica: ficha ? ficha.semana : Math.ceil(clampedDay / 7),
         dayOfWeek,
         weekLabel,
         shortLabel,
         month: profile.month,
-        trimester: profile.trimester,
+        trimester: ficha ? ficha.trimestre : profile.trimester,
         percent,
         remainingDays: TOTAL_GESTATION_DAYS - clampedDay,
         fruit: profile.fruit,
@@ -96,11 +104,16 @@ function getDayData(dayIndex) {
         measureType: profile.measureType,
         weightG,
         weightLabel,
+        tamanoTexto: ficha ? ficha.tamano : `${lengthCm} cm (${profile.measureType})`,
+        pesoTexto: ficha ? ficha.peso : weightLabel,
         stage: profile.stage,
         diagram: entry ? entry.diagram : 'uterus-height',
-        headline: entry ? entry.headline : `Día ${clampedDay} · ${weekLabel}`,
+        headline: ficha ? ficha.titulo : (entry ? entry.headline : `Día ${clampedDay} · ${weekLabel}`),
+        paragraphs,
+        datoCientifico: ficha ? ficha.dato_cientifico : (entry && entry.funFacts ? entry.funFacts[0] : ''),
+        fuente: ficha ? ficha.fuente : 'Williams 26e / Langman 14e / Mayo Clinic / ACOG',
         traits: entry ? entry.traits : [],
-        desc: entry ? entry.desc : '',
+        desc: ficha ? ficha.texto : (entry ? entry.desc : ''),
         funFacts: entry ? entry.funFacts : [],
         recommendations: entry ? entry.recommendations : []
     };

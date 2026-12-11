@@ -738,12 +738,54 @@ body.light-guide .progress-container {
 }
 
 .metric-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
     background: var(--bg-elevated);
     border: 1px solid var(--glass-border);
     border-radius: 12px;
     padding: 6px 10px;
     font-size: 0.76rem;
     font-weight: 600;
+}
+
+.metric-tag .material-icons-round {
+    font-size: 0.95rem;
+    color: var(--accent-secondary);
+}
+
+.ficha-fact-box {
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: 16px;
+    background: rgba(110, 193, 164, 0.1);
+    border: 1px solid rgba(110, 193, 164, 0.3);
+}
+
+.fact-header {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--t1-color);
+    font-size: 0.86rem;
+    margin-bottom: 5px;
+}
+
+.fact-header .material-icons-round {
+    font-size: 1.05rem;
+}
+
+.ficha-fact-box p {
+    font-size: 0.85rem;
+    line-height: 1.45;
+    margin-bottom: 6px;
+}
+
+.fact-source {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    font-weight: 500;
 }
 
 .ficha-section {
@@ -1256,4 +1298,85 @@ body.light-guide .ficha-section h4 {
     background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
     border: none;
     color: #fff;
+}
+
+/* Atlas 3x3 Evolución Mes 1–9 */
+.atlas-toggle-btn {
+    width: 100%;
+    border: 1px solid var(--glass-border);
+    background: var(--bg-elevated);
+    color: var(--text-main);
+    border-radius: 14px;
+    padding: 9px 12px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: transform 0.15s ease, border-color 0.2s ease;
+}
+
+.atlas-toggle-btn:active { transform: scale(0.98); }
+
+.atlas-drawer {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.35s ease;
+}
+
+.atlas-drawer.open {
+    max-height: 520px;
+    opacity: 1;
+    margin-bottom: 12px;
+}
+
+.atlas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.atlas-cell {
+    border: 1px solid var(--glass-border);
+    background: var(--svg-bg);
+    color: var(--text-main);
+    border-radius: 16px;
+    padding: 8px 6px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    transition: transform 0.15s ease, border-color 0.2s ease;
+}
+
+.atlas-cell:active { transform: scale(0.96); }
+
+.atlas-cell svg {
+    width: 100%;
+    max-width: 78px;
+    height: auto;
+    display: block;
+}
+
+.atlas-cell strong {
+    font-size: 0.74rem;
+    font-weight: 700;
+}
+
+.atlas-cell span {
+    font-size: 0.62rem;
+    color: var(--text-muted);
+    line-height: 1.15;
+}
+
+.atlas-cell.done {
+    border-color: rgba(110, 193, 164, 0.38);
+}
+
+.atlas-cell.current {
+    border-color: var(--accent);
+    background: rgba(236, 112, 142, 0.14);
+    box-shadow: 0 0 0 1px rgba(236, 112, 142, 0.35), 0 6px 16px var(--accent-glow);
 }

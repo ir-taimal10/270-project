@@ -156,6 +156,9 @@ function jumpToMonth(month) {
 function renderActiveFicha(day) {
     const container = document.getElementById('active-ficha');
     const isToday = day.dayIndex === currentTodayDayIndex;
+    const p1 = day.paragraphs[0] || '';
+    const p2 = day.paragraphs[1] || '';
+    const p3 = day.paragraphs[2] || '';
 
     container.innerHTML = `
         <div class="ficha-top">
@@ -169,7 +172,7 @@ function renderActiveFicha(day) {
         <div class="diagrams-grid">
             <div class="diagram-box">
                 ${renderFetalDiagramSVG(day)}
-                <div class="diagram-caption">Desarrollo intrauterino</div>
+                <div class="diagram-caption">Desarrollo embrionario y fetal</div>
             </div>
             <div class="diagram-box">
                 ${renderSizeComparisonSVG(day)}
@@ -180,37 +183,42 @@ function renderActiveFicha(day) {
             </div>
         </div>
 
+        <button class="atlas-toggle-btn" onclick="toggleFichaAtlas()">
+            Ver proceso completo Mes 1–9 (actual: Mes ${day.month})
+        </button>
+        <div class="atlas-drawer" id="ficha-atlas-drawer">
+            ${renderNineMonthAtlasHTML(day)}
+        </div>
+
         <div class="ficha-metrics">
-            <span class="metric-tag">📏 ${day.lengthCm} cm (${day.measureType})</span>
-            <span class="metric-tag">⚖️ ${day.weightLabel}</span>
-            <span class="metric-tag">🗓️ Mes ${day.month} de 9</span>
-            <span class="metric-tag">⏳ ${day.remainingDays} días restantes</span>
+            <span class="metric-tag"><span class="material-icons-round">straighten</span> ${day.tamanoTexto}</span>
+            <span class="metric-tag"><span class="material-icons-round">monitor_weight</span> ${day.pesoTexto}</span>
+            <span class="metric-tag"><span class="material-icons-round">calendar_today</span> Mes ${day.month} de 9</span>
+            <span class="metric-tag"><span class="material-icons-round">schedule</span> ${day.remainingDays} días restantes</span>
         </div>
 
         <div class="ficha-section">
-            <h4><span class="material-icons-round">child_care</span> Características del bebé hoy</h4>
-            <ul class="ficha-bullets">
-                ${day.traits.map((t) => `<li>${t}</li>`).join('')}
-            </ul>
+            <h4><span class="material-icons-round">child_care</span> Qué ocurre con el bebé hoy</h4>
+            <p>${p1}</p>
         </div>
 
         <div class="ficha-section">
-            <h4><span class="material-icons-round">menu_book</span> Descripción e información</h4>
-            <p>${day.desc}</p>
+            <h4><span class="material-icons-round">self_improvement</span> Tu cuerpo y síntomas normales en esta etapa</h4>
+            <p>${p2}</p>
         </div>
 
         <div class="ficha-section">
-            <h4><span class="material-icons-round">auto_awesome</span> Datos de interés</h4>
-            <ul class="ficha-bullets facts">
-                ${day.funFacts.map((f) => `<li>${f}</li>`).join('')}
-            </ul>
+            <h4><span class="material-icons-round">health_and_safety</span> Tip práctico y señal de cuidado</h4>
+            <p>${p3}</p>
         </div>
 
-        <div class="ficha-section">
-            <h4><span class="material-icons-round">favorite</span> Recomendaciones para este día</h4>
-            <ul class="ficha-bullets recs">
-                ${day.recommendations.map((r) => `<li>${r}</li>`).join('')}
-            </ul>
+        <div class="ficha-fact-box">
+            <div class="fact-header">
+                <span class="material-icons-round">biotech</span>
+                <strong>Dato científico</strong>
+            </div>
+            <p>${day.datoCientifico}</p>
+            <small class="fact-source">Fuentes: ${day.fuente}</small>
         </div>
     `;
 }
@@ -281,17 +289,17 @@ function renderTimeline(activeDay) {
                     </div>
                     <div class="timeline-details ${isCurrent ? 'open' : ''}" id="details-${idx}">
                         <div class="detail-row">
-                            <span class="detail-time">Bebé</span>
-                            <span class="detail-act">${obj.traits[0]}</span>
-                            <span class="detail-note">${obj.funFacts[0]}</span>
+                            <span class="detail-time">Desarrollo</span>
+                            <span class="detail-act">${obj.datoCientifico}</span>
+                            <span class="detail-note">${(obj.paragraphs[0] || '').split(/(?<=[.!?])\s+/)[0] || ''}</span>
                         </div>
                         <div class="detail-row">
                             <span class="detail-time">Cuidado</span>
-                            <span class="detail-act">Recomendación del día</span>
-                            <span class="detail-note">${obj.recommendations[0]}</span>
+                            <span class="detail-act">Orientación del día</span>
+                            <span class="detail-note">${(obj.paragraphs[2] || '').split(/(?<=[.!?])\s+/)[0] || ''}</span>
                         </div>
                         <button class="open-ficha-btn" onclick="event.stopPropagation(); selectDay(${obj.dayIndex})">
-                            Abrir Ficha y Diagramas SVG (${obj.shortLabel})
+                            Abrir ficha médica y diagramas (${obj.shortLabel})
                         </button>
                     </div>
                 </div>
@@ -344,10 +352,27 @@ function toggleTimelineScope() {
     renderTimeline(getDayData(selectedDayIndex));
 }
 
+function toggleFichaAtlas() {
+    vibrate();
+    const drawer = document.getElementById('ficha-atlas-drawer');
+    if (drawer) drawer.classList.toggle('open');
+}
+
+function selectMonthFromAtlas(month) {
+    jumpToMonth(month);
+    const firstTabBtn = document.querySelector('.tab[data-tab="itinerario"]');
+    switchTab('itinerario', firstTabBtn);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
 function renderMasterMap(day) {
     const el = document.getElementById('master-pregnancy-map');
     if (el) {
         el.innerHTML = renderMasterNineMonthsSVG(day);
+    }
+    const atlasEl = document.getElementById('master-atlas-map');
+    if (atlasEl) {
+        atlasEl.innerHTML = renderNineMonthAtlasHTML(day);
     }
 }
 
@@ -490,17 +515,21 @@ async function forceOfflineCache() {
         if ('serviceWorker' in navigator) {
             await navigator.serviceWorker.register('./sw.js');
         }
-        const cache = await caches.open('dulce-espera-v7');
+        const cache = await caches.open('dulce-espera-v13');
         const localResources = [
             './',
             './index.html',
             './style.css',
             './app.js',
             './month-fetus-svgs.js',
+            './month-3-fetus.svg',
+            './month-9-fetus.svg',
             './svg-diagrams.js',
             './data/days-t1.js',
             './data/days-t2.js',
             './data/days-t3.js',
+            './data/fichas-280.js',
+            './data/fichas-280.json',
             './data/gestation.js',
             './manifest.webmanifest',
             './icons/icon-192.png',

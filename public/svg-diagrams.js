@@ -13,23 +13,74 @@ function getTrimesterPalette(trimester) {
 function renderFetalDiagramSVG(day) {
     const month = Math.max(1, Math.min(9, day.month));
     const pal = getTrimesterPalette(day.trimester);
-    const inner = MONTH_FETUS_INNER[month];
 
-    const tilt = (day.dayOfWeek - 3) * 1.6;
-    const scale = 0.992 + day.dayOfWeek * 0.002;
-    const wobble = Math.sin(day.dayIndex * 0.8) * 2;
+    if (month === 3) {
+        return `
+            <svg viewBox="0 0 200 226" role="img" aria-label="Desarrollo fetal ${day.shortLabel} · mes 3">
+                <image href="./month-3-fetus.svg" x="16" y="20" width="168" height="186" preserveAspectRatio="xMidYMid meet"/>
+                <text x="12" y="16" fill="var(--svg-muted)" font-size="9.5" font-weight="700">DÍA ${day.dayIndex} · MES 3</text>
+                <text x="100" y="219" text-anchor="middle" fill="${pal.main}" font-size="10.5" font-weight="700">${day.shortLabel} · ${day.lengthCm} cm</text>
+            </svg>
+        `;
+    }
+
+    if (month === 9) {
+        return `
+            <svg viewBox="0 0 200 226" role="img" aria-label="Desarrollo fetal ${day.shortLabel} · mes 9">
+                <svg x="16" y="20" width="168" height="186" viewBox="160 30 990 1310" preserveAspectRatio="xMidYMid meet">
+                    <image href="./month-9-fetus.svg" x="0" y="0" width="1392" height="1552"/>
+                </svg>
+                <text x="12" y="16" fill="var(--svg-muted)" font-size="9.5" font-weight="700">DÍA ${day.dayIndex} · MES 9</text>
+                <text x="100" y="219" text-anchor="middle" fill="${pal.main}" font-size="10.5" font-weight="700">${day.shortLabel} · ${day.lengthCm} cm</text>
+            </svg>
+        `;
+    }
+
+    const inner = MONTH_FETUS_INNER[month];
+    const tilt = (day.dayOfWeek - 3) * 1.15;
+    const monthProgress = Math.min(1, Math.max(0, (day.week % 4 + day.dayOfWeek / 7) / 4));
+    const scale = 0.94 + monthProgress * 0.08;
+    const wobble = Math.sin(day.dayIndex * 0.7) * 1.8;
 
     return `
-        <svg viewBox="0 0 200 230" role="img" aria-label="Desarrollo fetal ${day.shortLabel} · mes ${month}">
+        <svg viewBox="0 0 200 226" role="img" aria-label="Desarrollo fetal ${day.shortLabel} · mes ${month}">
             <g transform="translate(100 112) rotate(${tilt.toFixed(2)}) scale(${scale.toFixed(3)}) translate(-100 -100)">
                 <g transform="translate(0 ${wobble.toFixed(2)})">
                     ${inner}
                 </g>
             </g>
-            <text x="12" y="16" fill="var(--svg-muted)" font-size="10" font-weight="700">DÍA ${day.dayIndex} · MES ${month}</text>
-            <text x="100" y="220" text-anchor="middle" fill="${pal.main}" font-size="11" font-weight="700">${day.shortLabel} · ${day.dayOfWeek} de 7</text>
+            <text x="12" y="16" fill="var(--svg-muted)" font-size="9.5" font-weight="700">DÍA ${day.dayIndex} · MES ${month}</text>
+            <text x="100" y="219" text-anchor="middle" fill="${pal.main}" font-size="10.5" font-weight="700">${day.shortLabel} · ${day.lengthCm} cm</text>
         </svg>
     `;
+}
+
+function renderNineMonthAtlasHTML(activeDay) {
+    const monthSubtitles = {
+        1: 'Sem 1–4 · Embrión',
+        2: 'Sem 5–8 · Latido',
+        3: 'Sem 9–12 · Feto',
+        4: 'Sem 13–16 · Huellas',
+        5: 'Sem 17–20 · Mitad',
+        6: 'Sem 21–24 · Pulmones',
+        7: 'Sem 25–28 · Ojos',
+        8: 'Sem 29–32 · 1.5 kg',
+        9: 'Sem 33–40 · Cefálico'
+    };
+    let cells = '';
+    for (let m = 1; m <= 9; m++) {
+        const isCurrent = m === activeDay.month;
+        const isDone = m < activeDay.month;
+        const stateCls = isCurrent ? 'current' : isDone ? 'done' : '';
+        cells += `
+            <button class="atlas-cell ${stateCls}" onclick="selectMonthFromAtlas(${m})" aria-label="Ver Mes ${m}">
+                <svg viewBox="0 0 200 202" aria-hidden="true">${MONTH_FETUS_INNER[m]}</svg>
+                <strong>Mes ${m}</strong>
+                <span>${monthSubtitles[m]}</span>
+            </button>
+        `;
+    }
+    return `<div class="atlas-grid">${cells}</div>`;
 }
 
 function renderFruitGraphic(fruitKey) {
