@@ -111,7 +111,7 @@ window.DAYS_T2 = {
     traits: ['Fémur y húmero alargándose con rapidez', 'Articulaciones de cadera y rodilla más flexibles', 'Peso cercano a 52 gramos y ~9.8 cm'],
     desc: 'Al cerrar la semana 14, el bebé ya supera los 50 gramos y sus piernas crecen más rápido que sus brazos para alcanzar la proporción humana típica.',
     funFacts: ['Tu apetito suele mejorar notablemente al entrar al cuarto mes.', 'Los senos pueden sentirse menos tensos pero continúan preparándose para la lactancia.'],
-    recommendations: ['Planificar menús semanales con verduras, proteínas y granos integrales.', 'Descansar 7–8 horas nocturnas.', 'Preparar lista de preguntas para tu control del mes 4.'],
+    recommendations: ['Planificar menús semanales con verduras, proteínas y granos integrales.', 'Descansar 7–8 horas nocturnas.', 'Preparar lista de preguntas para tu control del mes 4.', 'No olvides tomar calcio, ácido fólico y bastante agua.'],
     diagram: 'nutrition-plate'
   },
   105: {
